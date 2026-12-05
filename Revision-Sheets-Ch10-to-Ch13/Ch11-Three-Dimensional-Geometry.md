@@ -1,127 +1,126 @@
-# 🧊 Chapter 11: Three Dimensional Geometry — Confidence Revision Sheet
+# Chapter 11: Three Dimensional Geometry — Master Learning Sheet
 
-> **NCERT Book File:** `lemh205.pdf` *(Only **17 pages** — Planes are REMOVED!)*  
-> **Board Weightage:** Part of **Unit IV (14 Marks total with Ch 10)** — **almost ALWAYS includes a 5-Mark Shortest Distance Question!**  
-> **CUET Weightage:** **3–4 MCQs (15–20 marks)** — Direction Cosines, Standard-Form Line Traps, Perpendicularity (`k`), Shortest Distance!  
-> **Amol's Anxiety Fix:** If you learned Chapter 10 (Vectors), **you already know 80% of Chapter 11!** A 3D line `r = a + λ b` is literally just a **starting point `a`** plus a **direction vector `b`**. There are NO Planes in the syllabus anymore!
+> **NCERT Source:** `lemh205.pdf` (Class 12 Core Maths, Chapter 11 — Note: Planes are NOT in the 2026–27 syllabus!) | **Board Weightage:** Unit IV (14 Marks combined with Ch 10 — usually a 5-mark Shortest Distance question!) | **CUET Role:** 3–4 MCQs (15–20 Marks)
 
 ---
 
-## 🧠 1. Plain-English Core Concepts
+## 1. 🧠 Concept Breakdown (Plain English)
 
-### 1. Direction Cosines (`l, m, n`) vs Direction Ratios (`a, b, c`)
-Imagine standing at the origin pointing a laser beam in 3D space:
-- **Direction Angles (`α, β, γ`):** Angles the line makes with the positive `x, y, z`-axes.
-- **Direction Cosines (`l, m, n`):** `l = cos α`, `m = cos β`, `n = cos γ`.  
-  **Golden Identity:** **`l² + m² + n² = 1`** *(Think of `(l, m, n)` as a unit vector!)*
-- **Direction Ratios (`a, b, c`):** Any 3 numbers proportional to `(l, m, n)`. *(If `(2, -1, -2)` are DRs, `(4, -2, -4)` are also DRs!)*
-- **How to convert DRs `(a, b, c)` → DCs `(l, m, n)`:** Just divide by length `r = √(a² + b² + c²)`:
-  `l = ± a/r`, `m = ± b/r`, `n = ± c/r`.
+In the rationalized NCERT textbook (`lemh205.pdf`), **Planes are completely removed**, leaving ONLY **Straight Lines in 3D space**!
 
-### 2. Two Ways to Write the Same Line
-Every line needs just **TWO things**:
-1. A **Point** it passes through: `a = x₁î + y₁ĵ + z₁k̂`
-2. A **Direction** vector it goes along: `b = aî + bĵ + ck̂`
+To describe ANY straight line floating in a 3D room, you only need two things (just like giving someone flying drone directions):
+1. **A Starting Point** $\vec{a} = x_1\hat{i} + y_1\hat{j} + z_1\hat{k}$ where the line passes through.
+2. **A Direction Arrow** $\vec{b} = a\hat{i} + b\hat{j} + c\hat{k}$ showing which way the line points.
 
-| Form | Formula | How to Read It Instantly |
-| :--- | :--- | :--- |
-| **Vector Form** | **`r = (x₁î + y₁ĵ + z₁k̂) + λ(aî + bĵ + ck̂)`** | Point = first bracket; Direction = bracket after `λ` |
-| **Cartesian Form** | **`(x - x₁)/a = (y - y₁)/b = (z - z₁)/c`** | Point = **`(x₁, y₁, z₁)`** (flip signs!); Direction = **`(a, b, c)`** (denominators!) |
-
-> **IMPORTANT:** You can convert Vector ↔ Cartesian in **5 seconds** just by swapping `(x₁, y₁, z₁)` and `(a, b, c)`!
-
-### 3. Angle, Perpendicular & Parallel Lines
-Just look at the two **direction vectors `b₁ = (a₁, b₁, c₁)` and `b₂ = (a₂, b₂, c₂)`** (ignore the starting points!):
-- **Angle:** `cos θ = |b₁ · b₂| / (|b₁||b₂|)`
-- **Perpendicular (`L₁ ⊥ L₂`):** **`a₁a₂ + b₁b₂ + c₁c₂ = 0`** *(Dot product = 0!)*
-- **Parallel (`L₁ ∥ L₂`):** **`a₁/a₂ = b₁/b₂ = c₁/c₂`**
-
-### 4. Shortest Distance Between Two Lines (The Guaranteed 5-Marker!)
-- **Skew Lines** (not parallel, never intersect — like a bridge road over a highway):
-  **`d = | (a₂ - a₁) · (b₁ × b₂) | / | b₁ × b₂ |`**
-- **Parallel Lines** (when `b₁` and `b₂` are same or proportional, use common `b`):
-  **`d = | b × (a₂ - a₁) | / | b |`**
-- **Intersecting Lines:** If `d = 0`, the two lines **intersect**!
+Put them together and you get the Vector Equation of a Line: $\vec{r} = \vec{a} + \lambda\vec{b}$. And what are **Skew Lines**? Imagine two highways: one on the ground going North-South, and an overpass bridge above it going East-West. They are **neither parallel nor intersecting** — and the **Shortest Distance** is the vertical height between them!
 
 ---
 
-## 🎯 2. "If You See THIS → Do THIS" Trigger Table
+## 2. 🛠️ The Step-by-Step Method (How to Solve)
 
-| What You See in the Question | Instant Action |
-| :--- | :--- |
-| **"Line makes equal angles with coordinate axes"** | `α = β = γ` ⇒ `l = m = n`. Since `3l² = 1`, DCs are **`(±1/√3, ±1/√3, ±1/√3)`**! |
-| **"Line makes angles `90°, 135°, 45°` with axes"** *(NCERT Ex 11.1 Q1)* | Just take `cos` of each: `cos 90° = 0`, `cos 135° = -1/√2`, `cos 45° = 1/√2`. |
-| **Weird Cartesian line like `(1 - x)/3 = (7y - 14)/2p = (z - 3)/2`** *(NCERT Ex 11.2 Q10)* | **STOP! Fix it to standard form FIRST!** Pull coefficients of `x, y, z` out to make them `+1`: `(x - 1)/(-3) = (y - 2)/(2p/7) = (z - 3)/2`. THEN read DRs! |
-| **"Line in `r = (1 - t)î + (t - 2)ĵ + (3 - 2t)k̂` form"** *(NCERT Ex 11.2 Q15)* | Separate numbers without `t` and numbers with `t`: `r = (î - 2ĵ + 3k̂) + t(-î + ĵ - 2k̂)`! Now `a` and `b` are crystal clear! |
-| **"Find shortest distance between two lines"** | Pull out `a₁, b₁, a₂, b₂` → compute `a₂ - a₁` → compute `b₁ × b₂` → dot them → divide by `|b₁ × b₂|`! |
-| **"Line passing through `(1,2,-4)` and `⊥` to two given lines"** *(NCERT Misc Q5)* | Its direction `b` MUST be **`b₁ × b₂`**! Find `b₁ × b₂`, then write `r = a + λ(b₁ × b₂)`! |
+### Method A: Reading & Converting Line Equations
+1. **Vector Form:** $\vec{r} = (x_1\hat{i} + y_1\hat{j} + z_1\hat{k}) + \lambda(a\hat{i} + b\hat{j} + c\hat{k})$.
+2. **Cartesian Standard Form:**
+   $$\frac{x - x_1}{a} = \frac{y - y_1}{b} = \frac{z - z_1}{c}$$
+   Before reading $(a, b, c)$, make sure $x, y, z$ each have coefficient **$+1$**!
 
----
-
-## 📝 3. Board Step-Marking Blueprint (The Guaranteed 5-Marker!)
-
-**Question:** Find the shortest distance between `r = (î + 2ĵ + 3k̂) + λ(î - 3ĵ + 2k̂)` and `r = (4î + 5ĵ + 6k̂) + μ(2î + 3ĵ + k̂)` *(NCERT Ex 11.2 Q14)*.
-1. **Extract vectors (`1 mark`):** Clearly write `a₁, b₁, a₂, b₂`. *(Check `b₁` is not proportional to `b₂` → skew lines!)*
-2. **Compute `a₂ - a₁` (`0.5 mark`):** `(4-1)î + (5-2)ĵ + (6-3)k̂ = 3î + 3ĵ + 3k̂`.
-3. **Compute `b₁ × b₂` & its magnitude (`2 marks`):**
-   - `b₁ × b₂ = | î ĵ k̂ ; 1 -3 2 ; 2 3 1 | = -9î + 3ĵ + 9k̂`
-   - `|b₁ × b₂| = √((-9)² + 3² + 9²) = √171 = 3√19`.
-4. **Apply formula (`1.5 marks`):**
-   - `(a₂ - a₁) · (b₁ × b₂) = 3(-9) + 3(3) + 3(9) = -27 + 9 + 27 = 9`.
-   - `d = |9| / (3√19) =` **`3 / √19` units**. *(Never forget `|...|` absolute value and "units"!)*
+### Method B: Shortest Distance Between Two Lines (The 5-Mark Blueprint)
+1. **Extract** $\vec{a}_1, \vec{b}_1$ from Line 1 and $\vec{a}_2, \vec{b}_2$ from Line 2.
+2. **Check if parallel:** Are $\vec{b}_1$ and $\vec{b}_2$ proportional ($\vec{b}_2 = k\vec{b}_1$)?
+   - **If NOT parallel (Skew Lines):**
+     1. Compute $\vec{a}_2 - \vec{a}_1$.
+     2. Compute $\vec{b}_1 \times \vec{b}_2$ (using the $3 \times 3$ determinant) and its magnitude $|\vec{b}_1 \times \vec{b}_2|$.
+     3. Apply:
+        $$d = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)|}{|\vec{b}_1 \times \vec{b}_2|}$$
+   - **If parallel ($\vec{b}_1 = \vec{b}_2 = \vec{b}$):** Apply:
+     $$d = \frac{|\vec{b} \times (\vec{a}_2 - \vec{a}_1)|}{|\vec{b}|}$$
 
 ---
 
-## ⚡ 4. CUET 20-Second Shortcut Corner
+## 3. ✍️ Worked Examples (The "Show Me" Phase)
 
-1. **The `sin²α + sin²β + sin²γ` Trick:**
-   - CUET loves asking `sin²α + sin²β + sin²γ = ?`
-   - Convert `sin² = 1 - cos²`: `(1 - l²) + (1 - m²) + (1 - n²) = 3 - (l² + m² + n²) = 3 - 1 =` **`2`**!
-   - Also **`cos 2α + cos 2β + cos 2γ = -1`**! *(Because `2(l²+m²+n²) - 3 = 2 - 3 = -1`)*
-2. **Reading Standard Form Trap in 5 Seconds:**
-   - Given `(2x - 4)/3 = (3 - y)/2 = (z + 1)/5`, NEVER answer `(3, 2, 5)`!
-   - Divide top & bottom by each variable's coefficient: `(x - 2)/(3/2) = (y - 3)/(-2) = (z + 1)/5` ⇒ DRs are `(3/2, -2, 5)` or `(3, -4, 10)`!
-3. **Which Coordinate Axis Is Parallel? (NCERT Misc Q2):**
-   - Line parallel to **x-axis** has direction **`î`** (DCs: `1, 0, 0`), Cartesian: `y = 0, z = 0` or `(x - 0)/1 = (y - 0)/0 = (z - 0)/0`.
-   - *(Note: `0` in denominator of Cartesian line means that coordinate stays constant!)*
-4. **If Two Lines Are Parallel (`b₁ = k b₂`):**
-   - Notice `b₁ × b₂ = 0`! If you try the skew-lines formula, you'll get `0/0` — immediately switch to the **parallel-lines formula** `|b × (a₂ - a₁)| / |b|`!
+### Example 1 (Easy) — NCERT Ex 11.1 Q3 & Ex 11.2 Q10
+**Question (NCERT Ex 11.1 Q3):** If a line has the direction ratios $-18, 12, -4$, then what are its direction cosines?
+
+**Solution:**
+1. Let $a = -18, b = 12, c = -4$. Compute $r = \sqrt{a^2 + b^2 + c^2}$:
+   $$r = \sqrt{(-18)^2 + 12^2 + (-4)^2} = \sqrt{324 + 144 + 16} = \sqrt{484} = 22$$
+2. Divide each direction ratio by $r = 22$ to get direction cosines $(l, m, n)$:
+   $$l = \frac{-18}{22} = -\frac{9}{11}, \quad m = \frac{12}{22} = \frac{6}{11}, \quad n = \frac{-4}{22} = -\frac{2}{11}$$
+   Thus the direction cosines are $-\frac{9}{11}, \frac{6}{11}, -\frac{2}{11}$.
 
 ---
 
-## ⚠️ 5. Top 4 Mistake Traps to Avoid
+### Example 2 (Medium/Board Level) — NCERT Example 9
+**Question:** Find the shortest distance between the lines $l_1$ and $l_2$ whose vector equations are $\vec{r} = \hat{i} + \hat{j} + \lambda(2\hat{i} - \hat{j} + \hat{k})$ and $\vec{r} = 2\hat{i} + \hat{j} - \hat{k} + \mu(3\hat{i} - 5\hat{j} + 2\hat{k})$.
 
-1. **Reading DRs without making coefficients of `x, y, z` equal to `+1`:** Biggest trap in CBSE & CUET! Always rewrite `(2x - 1)` as `2(x - 1/2)` and `(1 - x)` as `-(x - 1)`.
-2. **Writing `(x + 2)/3` gives point `(+2, ...)`:** WRONG! Standard form is `(x - x₁)`, so `(x + 2)` means **`x₁ = -2`**!
-3. **Using the Skew-Lines formula when `b₁ ∥ b₂`:** Always check `a₁/a₂ = b₁/b₂ = c₁/c₂` first!
-4. **Negative Distance:** Always keep the modulus **`|...|`** around the dot product `(a₂ - a₁)·(b₁ × b₂)` — distance can NEVER be negative!
+**Solution (Full Step-Marking Format):**
+1. Compare with $\vec{r} = \vec{a}_1 + \lambda\vec{b}_1$ and $\vec{r} = \vec{a}_2 + \mu\vec{b}_2$:
+   $$\vec{a}_1 = \hat{i} + \hat{j}, \quad \vec{b}_1 = 2\hat{i} - \hat{j} + \hat{k}$$
+   $$\vec{a}_2 = 2\hat{i} + \hat{j} - \hat{k}, \quad \vec{b}_2 = 3\hat{i} - 5\hat{j} + 2\hat{k}$$
+   (Since $\vec{b}_1$ is not a scalar multiple of $\vec{b}_2$, the lines are not parallel.)
+2. Compute $\vec{a}_2 - \vec{a}_1$:
+   $$\vec{a}_2 - \vec{a}_1 = (2 - 1)\hat{i} + (1 - 1)\hat{j} + (-1 - 0)\hat{k} = \hat{i} - \hat{k}$$
+3. Compute $\vec{b}_1 \times \vec{b}_2$:
+   $$\vec{b}_1 \times \vec{b}_2 = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 2 & -1 & 1 \\ 3 & -5 & 2 \end{vmatrix} = (-2 + 5)\hat{i} - (4 - 3)\hat{j} + (-10 + 3)\hat{k} = 3\hat{i} - \hat{j} - 7\hat{k}$$
+4. Compute $|\vec{b}_1 \times \vec{b}_2|$:
+   $$|\vec{b}_1 \times \vec{b}_2| = \sqrt{3^2 + (-1)^2 + (-7)^2} = \sqrt{9 + 1 + 49} = \sqrt{59}$$
+5. Compute the dot product $(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)$:
+   $$(\hat{i} + 0\hat{j} - \hat{k}) \cdot (3\hat{i} - \hat{j} - 7\hat{k}) = 1(3) + 0(-1) + (-1)(-7) = 3 + 7 = 10$$
+6. Substitute into the shortest distance formula:
+   $$d = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)|}{|\vec{b}_1 \times \vec{b}_2|} = \frac{10}{\sqrt{59}} \text{ units}$$
 
 ---
 
-## ✅ 6. Targeted Must-Do NCERT Checklist (`lemh205.pdf`)
+### Example 3 (Hard/CUET Level) — NCERT Ex 11.2 Q10 & Misc Q5
+**Question (NCERT Ex 11.2 Q10):** Find the values of $p$ so that the lines $\frac{1 - x}{3} = \frac{7y - 14}{2p} = \frac{z - 3}{2}$ and $\frac{7 - 7x}{3p} = \frac{y - 5}{1} = \frac{6 - z}{5}$ are at right angles.
 
-Just **11 questions** cover 95% of Boards & CUET:
-- **Ex 11.1:** Q1, Q3, Q4, Q5
-- **Ex 11.2:** Q3, Q5, Q9(i), Q10, Q12, Q14, Q15
-- **Misc Ex:** Q2, Q3, Q4, Q5
+**Solution:**
+1. **Fix BOTH equations into standard Cartesian form** (make coefficient of $x, y, z$ equal to $+1$):
+   - Line 1: Divide top and bottom of middle term by $7$ and negate the first term:
+     $$\frac{x - 1}{-3} = \frac{y - 2}{\frac{2p}{7}} = \frac{z - 3}{2}$$
+     So direction ratios of Line 1 are $(a_1, b_1, c_1) = (-3, \frac{2p}{7}, 2)$.
+   - Line 2: Divide first term by $-7$ and negate third term:
+     $$\frac{x - 1}{-\frac{3p}{7}} = \frac{y - 5}{1} = \frac{z - 6}{-5}$$
+     So direction ratios of Line 2 are $(a_2, b_2, c_2) = (-\frac{3p}{7}, 1, -5)$.
+2. Since the lines are at right angles (perpendicular), $a_1 a_2 + b_1 b_2 + c_1 c_2 = 0$:
+   $$(-3)(-\frac{3p}{7}) + (\frac{2p}{7})(1) + (2)(-5) = 0$$
+   $$\frac{9p}{7} + \frac{2p}{7} - 10 = 0 \Rightarrow \frac{11p}{7} = 10 \Rightarrow p = \frac{70}{11}$$
 
 ---
 
-## 💪 7. 5-Question Confidence Check
+## 4. ⚡ The CUET 60-Second Kill
 
-1. If a line has direction ratios `2, -1, -2`, find its direction cosines.
-2. What is the value of `sin²α + sin²β + sin²γ` for any line in 3D space?
-3. Find the point and direction vector of the line `(5 - x)/3 = (y + 4)/7 = (2z - 6)/4`.
-4. Find `p` if the lines `(x - 1)/3 = (y - 2)/(2p) = (z - 3)/2` and `(x - 1)/(3p) = (y - 5)/1 = (z - 6)/(-5)` are perpendicular.
-5. Check if lines `r = (î + ĵ) + λ(2î - ĵ + k̂)` and `r = (2î + ĵ - k̂) + μ(4î - 2ĵ + 2k̂)` are skew or parallel.
+1. **Shortcut 1 — Direction Cosine Identity ($\sin^2\alpha + \sin^2\beta + \sin^2\gamma = 2$):**
+   Since $l^2 + m^2 + n^2 = \cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1$, CUET loves asking for $\sin^2\alpha + \sin^2\beta + \sin^2\gamma$ or $\cos 2\alpha + \cos 2\beta + \cos 2\gamma$. Memorize both instantly:
+   $$\sin^2\alpha + \sin^2\beta + \sin^2\gamma = 3 - (l^2 + m^2 + n^2) = 2$$
+   $$\cos 2\alpha + \cos 2\beta + \cos 2\gamma = 2(l^2 + m^2 + n^2) - 3 = -1$$
+2. **Shortcut 2 — Reading $(a, b, c)$ from Non-Standard Lines in 5 Seconds:**
+   Instead of rewriting the whole line, just divide each denominator by the coefficient of $x, y, z$ in its numerator! For $\frac{5 - x}{3} = \frac{2y - 6}{4} = \frac{z + 1}{5}$, divide denominators by $(-1, 2, 1)$ to instantly read DRs $(-3, 2, 5)$!
+
+---
+
+## 5. 🚨 The Red Zone (Traps to Avoid)
+
+- **Trap #1 (Unfixed Cartesian Form):** Reading direction ratios directly from $\frac{1 - x}{3}$ as $+3$ instead of $-3$ is the **#1 mistake** in CBSE and CUET! Always make coefficients of $x, y, z$ equal to $+1$ first.
+- **Trap #2 (Sign of the Point in Cartesian Form):** In $\frac{x + 2}{3} = \frac{y - 1}{4} = \frac{z}{5}$, the point on the line is $(-2, 1, 0)$, NOT $(+2, -1, 0)$!
+- **Trap #3 (Using Skew Formula on Parallel Lines):** If $\vec{b}_1$ and $\vec{b}_2$ are parallel ($\vec{b}_1 \times \vec{b}_2 = \vec{0}$), the skew formula gives $\frac{0}{0}$! Always check proportionality of $\vec{b}_1, \vec{b}_2$ first, and use $\frac{|\vec{b} \times (\vec{a}_2 - \vec{a}_1)|}{|\vec{b}|}$ if parallel.
+- **Trap #4 (Forgetting $| \cdot |$ Modulus in Distance):** Distance is always non-negative — never leave a negative numerator!
+
+---
+
+## 6. 🎯 Your Turn (Practice)
+
+1. **(Easy — NCERT Ex 11.1 Q1):** If a line makes angles $90^\circ, 135^\circ, 45^\circ$ with the $x, y$ and $z$-axes respectively, find its direction cosines.
+2. **(Board-Level — NCERT Ex 11.2 Q14):** Find the shortest distance between the lines $\vec{r} = (\hat{i} + 2\hat{j} + 3\hat{k}) + \lambda(\hat{i} - 3\hat{j} + 2\hat{k})$ and $\vec{r} = (4\hat{i} + 5\hat{j} + 6\hat{k}) + \mu(2\hat{i} + 3\hat{j} + \hat{k})$.
+3. **(CUET MCQ — Standard Concept):** If a line makes equal angles with all three coordinate axes, then its direction cosines are:
+   (A) $(\pm 1, \pm 1, \pm 1)$   (B) $(\pm \frac{1}{3}, \pm \frac{1}{3}, \pm \frac{1}{3})$   (C) $(\pm \frac{1}{\sqrt{3}}, \pm \frac{1}{\sqrt{3}}, \pm \frac{1}{\sqrt{3}})$   (D) $(0, 0, 1)$
 
 <details>
-<summary><b>🔓 Click to Check Answers</b></summary>
+<summary><b>Click to Reveal Answers & Explanations</b></summary>
 
-1. `r = √(4 + 1 + 4) = 3` ⇒ **`(2/3, -1/3, -2/3)`**.
-2. **`2`**.
-3. Rewrite in standard form: `(x - 5)/(-3) = (y + 4)/7 = (z - 3)/2`. Point = **`(5, -4, 3)`**, Direction = **`(-3, 7, 2)`**.
-4. `3(3p) + (2p)(1) + 2(-5) = 0` ⇒ `11p = 10` ⇒ **`p = 10/11`**.
-5. Look at directions: `b₂ = 4î - 2ĵ + 2k̂ = 2(2î - ĵ + k̂) = 2b₁` ⇒ **Parallel!** (Use parallel-lines distance formula!).
+1. $l = \cos 90^\circ = 0$, $m = \cos 135^\circ = -\frac{1}{\sqrt{2}}$, $n = \cos 45^\circ = \frac{1}{\sqrt{2}}$.
+2. $\vec{a}_2 - \vec{a}_1 = 3\hat{i} + 3\hat{j} + 3\hat{k}$, $\vec{b}_1 \times \vec{b}_2 = -9\hat{i} + 3\hat{j} + 9\hat{k}$, $|\vec{b}_1 \times \vec{b}_2| = \sqrt{81 + 9 + 81} = \sqrt{171} = 3\sqrt{19}$. Dot product $= -27 + 9 + 27 = 9$. So $d = \frac{9}{3\sqrt{19}} = \frac{3}{\sqrt{19}}$ units.
+3. **(C) $(\pm \frac{1}{\sqrt{3}}, \pm \frac{1}{\sqrt{3}}, \pm \frac{1}{\sqrt{3}})$**. Equal angles give $l = m = n$, and $l^2 + m^2 + n^2 = 1 \Rightarrow 3l^2 = 1 \Rightarrow l = \pm \frac{1}{\sqrt{3}}$.
 
 </details>

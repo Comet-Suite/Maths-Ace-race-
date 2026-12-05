@@ -1,134 +1,108 @@
-# 🧩 Chapter 7: Integrals (Targeted High-ROI Guide) — Confidence Revision Sheet
+# Chapter 7: Integrals — Master Learning Sheet
 
-> **NCERT Book File:** `lemh201.pdf` *(67 pages — DO NOT try to do everything!)*  
-> **Board Weightage:** **~8–12 Marks** (usually 1–2 MCQs + 1 substitution/parts + 1 **Definite Integral King Property** question!)  
-> **CUET Weightage:** **4–6 MCQs (20–30 marks)** — Basic formulas, `eˣ[f(x)+f'(x)]`, Odd/Even `∫[-a, a]`, King's Property!  
-> **Amol's Anxiety Fix:** Chapter 7 looks scary ONLY if you try to memorize 200 weird questions. For **60+/80**, you ONLY need **5 high-ROI patterns**! Plus, in CUET you can **differentiate the 4 options** instead of integrating!
+> **NCERT Source:** `lemh201.pdf` (Class 12 Core Maths, Chapter 7 — Note: Definite Integral as Limit of Sum is NOT in the 2026–27 syllabus!) | **Board Weightage:** 8–12 Marks | **CUET Role:** 4–6 MCQs (20–30 Marks)
 
 ---
 
-## 🧠 1. The ONLY 5 Patterns You Need First (High-ROI Strategy)
+## 1. 🧠 Concept Breakdown (Plain English)
 
-Master these 5 in order — they cover ~80% of Board & CUET questions:
+Integration is literally **Differentiation in reverse** (the "Undo Button"!). If the derivative of $x^3$ is $3x^2$, then the integral of $3x^2$ brings you right back to $x^3 + C$ (we always add a constant $+ C$ in indefinite integrals because the derivative of any constant is $0$).
 
-### Pattern 1: Direct Formula + Algebra Split (`Ex 7.1`)
-Split numerators over single denominators!
-- Example: `∫ (x³ + 3x + 4)/√x dx = ∫ (x^(5/2) + 3x^(1/2) + 4x^(-1/2)) dx` → apply `∫ xⁿ dx = xⁿ⁺¹/(n+1)`!
-
-### Pattern 2: Substitution `t` (`Ex 7.2`) — "Spot Function + Its Derivative!"
-Look for an expression `g(x)` AND its derivative `g'(x)` sitting next to `dx`. Put **`g(x) = t`**!
-- Classic Examples:
-  - `∫ (2x)/(1 + x²) dx`: Put `1 + x² = t` ⇒ `2x dx = dt` ⇒ **`log|1 + x²| + C`**!
-  - `∫ (tan⁻¹x)/(1 + x²) dx`: Put `tan⁻¹x = t` ⇒ `dx/(1+x²) = dt` ⇒ **`(tan⁻¹x)²/2 + C`**!
-  - `∫ (log x)/x dx`: Put `log x = t` ⇒ `(1/x)dx = dt` ⇒ **`(log x)²/2 + C`**!
-  - **Super Shortcut:** **`∫ f'(x)/f(x) dx = log |f(x)| + C`**!
-
-### Pattern 3: The Magic `eˣ [f(x) + f'(x)]` Pattern (`Ex 7.6 Q16–20`)
-**`∫ eˣ [ f(x) + f'(x) ] dx = eˣ f(x) + C`**
-- Example: `∫ eˣ (sin x + cos x) dx = eˣ sin x + C` *(since derivative of `sin x` is `cos x`!)*.
-- Example: `∫ eˣ (1/x - 1/x²) dx = eˣ (1/x) + C` *(since derivative of `1/x` is `-1/x²`!)*.
-
-### Pattern 4: Partial Fractions (`Ex 7.5`) — Only Proper Fractions!
-If Numerator degree ≥ Denominator degree → **Divide first!** Otherwise split:
-- `1 / [(x - a)(x - b)] = A/(x - a) + B/(x - b)`
-- `1 / [(x - a)²(x - b)] = A/(x - a) + B/(x - a)² + C/(x - b)`
-- `1 / [(x - a)(x² + b)] = A/(x - a) + (Bx + C)/(x² + b)`
-
-### Pattern 5: Definite Integrals (`Ex 7.8 – 7.10`) — **King's Property (`P4`) & Odd/Even (`P7`)!**
-- **King's Property (`P4`) — THE MOST REPEATED 3/5-MARKER IN CBSE:**
-  1. Call the integral `I = ∫[a, b] f(x) dx`.
-  2. Replace every `x` with **`(a + b - x)`** (or `a - x` when lower limit is `0`).
-  3. **ADD** the old `I` and new `I`: `2I = ∫[a, b] 1 dx = b - a` ⇒ **`I = (b - a) / 2`**!
-  *(Works on `∫[0, π/2] √sin x / (√sin x + √cos x) dx = π/4` — `Ex 7.10 Q2`!)*
-- **Odd/Even (`P7`) — INSTANT ZERO:**
-  If limits are symmetric **`-a` to `+a`**: check `f(-x)`:
-  - If `f(-x) = -f(x)` (**Odd**): **Answer = `0`!** *(e.g. `∫[-π/2, π/2] sin⁷x dx = 0`, `Ex 7.10 Q13`!)*
-  - If `f(-x) = f(x)` (**Even**): `2 ∫[0, a] f(x) dx`.
+And what is a **Definite Integral** $\int_a^b f(x) dx$? Instead of giving an algebraic formula $+ C$, it locks in start and end limits $a$ and $b$ and gives a **single number** representing the net signed area under the curve from $x = a$ to $x = b$!
 
 ---
 
-## 🎯 2. "If You See THIS → Do THIS" Trigger Table
+## 2. 🛠️ The Step-by-Step Method (How to Solve)
 
-| What You See in the Integral | Instant Move |
-| :--- | :--- |
-| **`sin²x` or `cos²x`** (`Ex 7.3`) | Replace with **`(1 - cos 2x)/2`** or **`(1 + cos 2x)/2`**! |
-| **`eˣ` multiplied by `(something + something)`** | Check if one term is the derivative of the other (`eˣ[f + f'] = eˣf`)! |
-| **`x · sin x`, `x · eˣ`, `log x`, `tan⁻¹x`** (`Ex 7.6`) | Use **By Parts (ILATE)**! *(For `∫ log x dx` or `∫ tan⁻¹x dx`, take `v = 1`!)* |
-| **`dx / (x² + 4x + 13)`** (`Ex 7.4`) | **Complete the square** in denominator: `(x + 2)² + 3²`, then use `1/a tan⁻¹(...)`! |
-| **`∫[-a, a] (...) dx`** (`Ex 7.10`) | Check Odd vs Even FIRST! If odd → `0`! |
-| **`∫[0, π/2] (sinⁿx) / (sinⁿx + cosⁿx) dx`** | **King's Property (`P4`)!** Answer is ALWAYS **`π/4`**! |
-| **Modulus `∫[a, b] |x - c| dx`** | Split at `x = c` where inside becomes `0`: `∫[a, c] -(x - c) dx + ∫[c, b] (x - c) dx`! |
-
----
-
-## 📝 3. Board Step-Marking Blueprint (King's Property 3/5-Marker!)
-
-**Question:** Evaluate `I = ∫[0, π/2] sin⁴x / (sin⁴x + cos⁴x) dx` *(NCERT Ex 7.10 Q1/Q3 style)*.
-1. **Label Equation (1) (`0.5 mark`):** `I = ∫[0, π/2] sin⁴x / (sin⁴x + cos⁴x) dx`.
-2. **State Property (`0.5 mark`):** Using `∫[0, a] f(x) dx = ∫[0, a] f(a - x) dx`:
-3. **Apply `x → π/2 - x` (`1.5 marks`):** Since `sin(π/2 - x) = cos x` and `cos(π/2 - x) = sin x`:  
-   `I = ∫[0, π/2] cos⁴x / (cos⁴x + sin⁴x) dx` ... (2).
-4. **Add (1) & (2) (`1 mark`):**  
-   `2I = ∫[0, π/2] (sin⁴x + cos⁴x)/(sin⁴x + cos⁴x) dx = ∫[0, π/2] 1 dx = [x]₀^(π/2) = π/2`.
-5. **Divide by 2 (`0.5 mark`):** **`I = π/4`**.
+When you look at an integral, run through this **4-Step Recognition Checklist** in order:
+1. **Can I split or apply a direct formula (Ex 7.1 / 7.4)?** Simplify algebra first (divide terms separately, or complete the square in quadratic denominators $x^2 + bx + c$).
+2. **Do I see a function AND its derivative (Ex 7.2)?** Put the inner function $g(x) = t$, replace $g'(x) dx = dt$, and integrate in $t$.
+3. **Is it a product $u \cdot v$ or $e^x[f(x) + f'(x)]$ (Ex 7.6)?**
+   - Check $\int e^x [f(x) + f'(x)] dx = e^x f(x) + C$ first!
+   - Otherwise use **By Parts (ILATE order for $u$):** $\int u v dx = u \int v dx - \int (u' \int v dx) dx$.
+4. **Is it a Definite Integral with tricky limits (Ex 7.10)?**
+   - Symmetric limits $[-a, a]$? Test **Odd/Even ($P_7$)** first ($f(-x) = -f(x) \Rightarrow 0$)!
+   - Limits $[0, a]$ or $[a, b]$ with $\sin x, \cos x$, or symmetric denominators? Use **King's Property ($P_4$ / $P_3$):** replace $x$ with $(a + b - x)$ and add the two equations!
 
 ---
 
-## ⚡ 4. CUET 20-Second Shortcut Corner
+## 3. ✍️ Worked Examples (The "Show Me" Phase)
 
-1. **Reverse-Differentiation Hack (Indefinite Integrals):**
-   - Stuck on `∫ f(x) dx` in a CUET MCQ? **Differentiate the 4 options!** Whichever option differentiates back to the question's integrand is the answer!
-2. **Generalized King Shortcut:**
-   - For ANY `n` (even `n = 3/2, 100, √`):  
-     **`∫[a, b] f(x) / (f(x) + f(a + b - x)) dx = (b - a) / 2`**!  
-   - *Check:* `∫[2, 8] √(10 - x) / (√x + √(10 - x)) dx` ⇒ `(8 - 2)/2 =` **`3`** in 3 seconds!
-3. **`∫[0, π/2] log(tan x) dx = 0`** and **`∫[0, π/2] log(sin x) dx = -(π/2) log 2`** *(NCERT Example 34 — memorize this exact number for CUET!)*.
-4. **Partial Fraction "Cover-Up" Trick (Heaviside):**
-   - For `1 / [(x - 1)(x - 3)] = A/(x - 1) + B/(x - 3)`:
-   - To find `A`, cover `(x - 1)` and plug `x = 1` into the rest: `1 / (1 - 3) = -1/2`!
-   - To find `B`, cover `(x - 3)` and plug `x = 3` into the rest: `1 / (3 - 1) = +1/2`!
-   - Zero simultaneous equations needed!
+### Example 1 (Easy) — NCERT Ex 7.2 Q37 & Ex 7.6 Q17
+**Question:** Evaluate (a) $\int \frac{x^3 \sin(\tan^{-1} x^4)}{1 + x^8} dx$ (NCERT Ex 7.2 Q37), and (b) $\int e^x (\frac{1}{x} - \frac{1}{x^2}) dx$.
+
+**Solution:**
+- **(a)** Put $t = \tan^{-1}(x^4)$. Differentiating gives $dt = \frac{4x^3}{1 + (x^4)^2} dx = \frac{4x^3}{1 + x^8} dx \Rightarrow \frac{x^3 dx}{1 + x^8} = \frac{dt}{4}$.
+  $$\int \frac{x^3 \sin(\tan^{-1} x^4)}{1 + x^8} dx = \frac{1}{4}\int \sin t \, dt = -\frac{1}{4}\cos t + C = -\frac{1}{4}\cos(\tan^{-1} x^4) + C$$
+- **(b)** Here $f(x) = \frac{1}{x}$ and $f'(x) = -\frac{1}{x^2}$. Using $\int e^x[f(x) + f'(x)] dx = e^x f(x) + C$:
+  $$\int e^x (\frac{1}{x} - \frac{1}{x^2}) dx = \frac{e^x}{x} + C$$
 
 ---
 
-## ⚠️ 5. Top 5 Mistake Traps to Avoid
+### Example 2 (Medium/Board Level) — NCERT Example 32
+**Question:** Evaluate $\int_0^{\pi/2} \frac{\sin^4 x}{\sin^4 x + \cos^4 x} dx$.
 
-1. **Forgetting `+ C`** in Indefinite Integrals (`0.5` mark lost per question in Boards!).
-2. **Not changing limits in Definite Integral Substitution:** If you put `u = cos x` for `x = 0` to `π/2`, you MUST change limits to `u = 1` to `0`!
-3. **Writing `∫ log x dx = 1/x`:** NO! `1/x` is the *derivative* of `log x`. Integral of `log x` (by parts with `1`) is **`x log x - x + C`**!
-4. **In `∫ 1/(x² + a²) dx`, forgetting `1/a` in front of `tan⁻¹(x/a)`** (whereas `∫ 1/√(a² - x²) dx = sin⁻¹(x/a)` has NO `1/a`!).
-5. **Forgetting `÷ (coefficient of x)`:** `∫ sin(3x) dx = (-cos 3x) / 3 + C`!
-
----
-
-## ✅ 6. Targeted Must-Do NCERT Checklist (`lemh201.pdf`)
-
-Focus ONLY on these **18 high-yield questions** (skip the rest until you've locked in 60+!):
-- **Ex 7.1:** Q10, Q12, Q19
-- **Ex 7.2:** Q2, Q10, Q19, Q37
-- **Ex 7.3:** Q1, Q3, Q13
-- **Ex 7.4:** Q1, Q10, Q12
-- **Ex 7.5:** Q1, Q7
-- **Ex 7.6:** Q9, Q16, Q18, Q20
-- **Ex 7.10:** Q2, Q5, Q8, Q13, Q16 *(plus Example 30 & Example 34!)*
+**Solution (Full Step-Marking Format):**
+1. Let the given integral be equation (1):
+   $$I = \int_0^{\pi/2} \frac{\sin^4 x}{\sin^4 x + \cos^4 x} dx$$
+2. Apply King's Property $P_4$: $\int_0^a f(x) dx = \int_0^a f(a - x) dx$ with $a = \frac{\pi}{2}$:
+   $$I = \int_0^{\pi/2} \frac{\sin^4(\frac{\pi}{2} - x)}{\sin^4(\frac{\pi}{2} - x) + \cos^4(\frac{\pi}{2} - x)} dx$$
+   Since $\sin(\frac{\pi}{2} - x) = \cos x$ and $\cos(\frac{\pi}{2} - x) = \sin x$:
+   $$I = \int_0^{\pi/2} \frac{\cos^4 x}{\cos^4 x + \sin^4 x} dx$$
+3. Add equation (1) and equation (2):
+   $$2I = \int_0^{\pi/2} \frac{\sin^4 x + \cos^4 x}{\sin^4 x + \cos^4 x} dx = \int_0^{\pi/2} 1 \, dx$$
+4. Integrate and apply limits:
+   $$2I = [x]_0^{\pi/2} = \frac{\pi}{2} - 0 = \frac{\pi}{2} \Rightarrow I = \frac{\pi}{4}$$
 
 ---
 
-## 💪 7. 5-Question Confidence Check
+### Example 3 (Hard/CUET Level) — NCERT Example 30
+**Question:** Evaluate $\int_0^\pi \frac{x \sin x}{1 + \cos^2 x} dx$.
 
-1. Evaluate `∫ (eˣ (tan⁻¹x + 1/(1+x²))) dx` *(Ex 7.6 Q17 style)*.
-2. Evaluate `∫[-1, 1] x¹⁷ cos⁴x dx`.
-3. Evaluate `∫[0, π/2] √cos x / (√sin x + √cos x) dx`.
-4. Evaluate `∫ (2x + 3) / (x² + 3x + 5) dx`.
-5. Evaluate `∫[1, 4] |x - 2| dx`.
+**Solution:**
+1. Let $I = \int_0^\pi \frac{x \sin x}{1 + \cos^2 x} dx$.
+2. Apply King's Property $P_4$ ($x \to \pi - x$):
+   $$I = \int_0^\pi \frac{(\pi - x)\sin(\pi - x)}{1 + \cos^2(\pi - x)} dx = \int_0^\pi \frac{(\pi - x)\sin x}{1 + \cos^2 x} dx$$
+   $$I = \pi \int_0^\pi \frac{\sin x}{1 + \cos^2 x} dx - I$$
+3. Move $-I$ to the left:
+   $$2I = \pi \int_0^\pi \frac{\sin x}{1 + \cos^2 x} dx \Rightarrow I = \frac{\pi}{2} \int_0^\pi \frac{\sin x}{1 + \cos^2 x} dx$$
+4. Substitute $\cos x = t \Rightarrow -\sin x \, dx = dt$. When $x = 0, t = 1$; when $x = \pi, t = -1$:
+   $$I = \frac{\pi}{2} \int_1^{-1} \frac{-dt}{1 + t^2} = \frac{\pi}{2} \int_{-1}^1 \frac{dt}{1 + t^2} = \pi \int_0^1 \frac{dt}{1 + t^2}$$
+   $$= \pi [\tan^{-1} t]_0^1 = \pi(\frac{\pi}{4} - 0) = \frac{\pi^2}{4}$$
+
+---
+
+## 4. ⚡ The CUET 60-Second Kill
+
+1. **Shortcut 1 — Differentiate the Options (Indefinite Integrals):**
+   Stuck on an Indefinite Integral MCQ $\int f(x) dx$? Differentiate the 4 answer choices (or plug in a simple number like $x = 0$ or $x = 1$ into the derivatives)! The option whose derivative equals the original integrand is guaranteed to be right.
+2. **Shortcut 2 — Generalized King & Odd-Function Killers:**
+   - For ANY symmetric ratio integral $\int_a^b \frac{f(x)}{f(x) + f(a + b - x)} dx$: the answer is ALWAYS $\frac{b - a}{2}$! (e.g., $\int_{\pi/6}^{\pi/3} \frac{1}{1 + \sqrt{\tan x}} dx$ from NCERT Ex 7.10 Q3 is $\frac{\pi/3 - \pi/6}{2} = \frac{\pi}{12}$ in 3 seconds!)
+   - For $\int_{-a}^a f(x) dx$, check $f(-x)$ first: if $f(-x) = -f(x)$ (like $x^3\cos^4 x$ or $\sin^7 x$), answer is **$0$** in 2 seconds!
+
+---
+
+## 5. 🚨 The Red Zone (Traps to Avoid)
+
+- **Trap #1 (Forgetting $+ C$):** Every indefinite integral loses $0.5$ marks in Boards if $+ C$ is omitted.
+- **Trap #2 (Not Updating Limits in Definite Substitution):** If you substitute $t = \cos x$ on $[0, \pi]$, you MUST change the limits from $x = 0, \pi$ to $t = 1, -1$!
+- **Trap #3 (Writing $\int \log x \, dx = \frac{1}{x}$):** $\frac{1}{x}$ is the *derivative* of $\log x$. To integrate $\log x$, use By Parts with $v = 1$: $\int \log x \, dx = x\log x - x + C$.
+- **Trap #4 (Missing $\frac{1}{a}$ in $\int \frac{dx}{x^2 + a^2}$):** $\int \frac{dx}{x^2 + a^2} = \frac{1}{a}\tan^{-1}(\frac{x}{a}) + C$, whereas $\int \frac{dx}{\sqrt{a^2 - x^2}} = \sin^{-1}(\frac{x}{a}) + C$ has NO $\frac{1}{a}$!
+
+---
+
+## 6. 🎯 Your Turn (Practice)
+
+1. **(Easy — NCERT Ex 7.10 Q13):** Evaluate $\int_{-\pi/2}^{\pi/2} \sin^7 x \, dx$.
+2. **(Board-Level — NCERT Example 33):** Evaluate $\int_{\pi/6}^{\pi/3} \frac{dx}{1 + \sqrt{\tan x}}$.
+3. **(CUET MCQ — NCERT Misc Q40):** If $f(a + b - x) = f(x)$, then $\int_a^b x f(x) dx$ is equal to:
+   (A) $\frac{a + b}{2}\int_a^b f(b - x) dx$   (B) $\frac{a + b}{2}\int_a^b f(b + x) dx$   (C) $\frac{b - a}{2}\int_a^b f(x) dx$   (D) $\frac{a + b}{2}\int_a^b f(x) dx$
 
 <details>
-<summary><b>🔓 Click to Check Answers</b></summary>
+<summary><b>Click to Reveal Answers & Explanations</b></summary>
 
-1. Derivative of `tan⁻¹x` is `1/(1+x²)` ⇒ **`eˣ tan⁻¹x + C`**.
-2. `f(-x) = (-x)¹⁷ cos⁴(-x) = -x¹⁷ cos⁴x = -f(x)` (Odd!) ⇒ **`0`**.
-3. By King's Property (`P4`) ⇒ **`π/4`**.
-4. Top = derivative of bottom (`f'(x)/f(x)`) ⇒ **`log |x² + 3x + 5| + C`**.
-5. Split at `x = 2`: `∫[1, 2] (2 - x) dx + ∫[2, 4] (x - 2) dx = 1/2 + 2 =` **`5/2`**.
+1. Let $f(x) = \sin^7 x$. Then $f(-x) = (\sin(-x))^7 = -\sin^7 x = -f(x)$ (odd function). By $P_7$, $\int_{-\pi/2}^{\pi/2} \sin^7 x \, dx = 0$.
+2. Rewrite as $I = \int_{\pi/6}^{\pi/3} \frac{\sqrt{\cos x}}{\sqrt{\cos x} + \sqrt{\sin x}} dx$. Using $P_3$ ($x \to \frac{\pi}{6} + \frac{\pi}{3} - x = \frac{\pi}{2} - x$) gives $I = \int_{\pi/6}^{\pi/3} \frac{\sqrt{\sin x}}{\sqrt{\sin x} + \sqrt{\cos x}} dx$. Adding both gives $2I = \int_{\pi/6}^{\pi/3} 1 \, dx = \frac{\pi}{3} - \frac{\pi}{6} = \frac{\pi}{6} \Rightarrow I = \frac{\pi}{12}$.
+3. **(D) $\frac{a + b}{2}\int_a^b f(x) dx$**. Using $P_3$, $I = \int_a^b (a + b - x)f(a + b - x)dx = (a + b)\int_a^b f(x)dx - I \Rightarrow 2I = (a + b)\int_a^b f(x)dx$.
 
 </details>

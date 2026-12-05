@@ -1,128 +1,116 @@
-# 🎢 Chapter 6: Applications of Derivatives — Confidence Revision Sheet
+# Chapter 6: Applications of Derivatives — Master Learning Sheet
 
-> **NCERT Book File:** `lemh106.pdf` *(Tangents/Normals & Approximations are REMOVED — only 3 exercises!)*  
-> **Board Weightage:** **4–6 Marks** (Expect a Rate of Change / Increasing-Decreasing 2–3 marker OR a 5-mark Maxima/Minima Case Study!)  
-> **CUET Weightage:** **3–4 MCQs (15–20 marks)** — Intervals of Increase/Decrease, Local Max/Min, Rate of Change!  
-> **Amol's Anxiety Fix:** Only **3 topics** exist in the whole chapter! And **Increasing/Decreasing** + **Rate of Change** literally use basic polynomial derivatives (`3x² - 6x`).
+> **NCERT Source:** `lemh106.pdf` (Class 12 Core Maths, Chapter 6 — Note: Tangents/Normals & Approximations are NOT in the 2026–27 syllabus!) | **Board Weightage:** 4–6 Marks | **CUET Role:** 3–4 MCQs (15–20 Marks)
 
 ---
 
-## 🧠 1. Plain-English Core Concepts
+## 1. 🧠 Concept Breakdown (Plain English)
 
-### 1. Rate of Change (`Ex 6.1`) — "Speedometer Maths"
-`dy/dt` simply means **"how fast `y` changes per second."**
-- **Increasing?** Positive (`+`). **Decreasing?** Negative (`-`).
-- **4-Step Word Problem Recipe:**
-  1. Write what is **given** (e.g., `dr/dt = 0.7 cm/s`).
-  2. Write the geometry **formula** (e.g., `Area A = πr²`, `Volume V = (4/3)πr³`).
-  3. Differentiate BOTH sides w.r.t. **`t`** (NEVER forget `* dr/dt` at the end!).
-  4. Plug in the numbers at the very end!
-
-### 2. Increasing & Decreasing Functions (`Ex 6.2`) — "Going Uphill vs Downhill"
-Imagine walking left-to-right along a roller coaster `y = f(x)`:
-- **Uphill (`f'(x) > 0`):** Strictly Increasing!
-- **Downhill (`f'(x) < 0`):** Strictly Decreasing!
-- **How to find the intervals (Wavy Curve / Sign-Check Method):**
-  1. Find `f'(x)` and factorize it completely.
-  2. Set `f'(x) = 0` to get **critical points** (say `x = 1, 3`).
-  3. Mark them on a number line → splits into `(-∞, 1)`, `(1, 3)`, `(3, ∞)`.
-  4. Pick ANY easy test number inside each interval (like `0`, `2`, `4`), plug into `f'(x)` → `+` means Increasing, `-` means Decreasing!
-
-### 3. Maxima & Minima (`Ex 6.3`) — "Hilltop vs Valley"
-- **Local Max / Min (Second Derivative Test):**
-  1. Find `f'(x) = 0` → critical point `x = c`.
-  2. Compute `f''(c)`:
-     - **`f''(c) < 0`** (negative) ⇒ **Local MAXIMA** *(Think: sad face `∩` = hilltop!)*
-     - **`f''(c) > 0`** (positive) ⇒ **Local MINIMA** *(Think: happy smile `∪` = valley!)*
-- **Absolute Max / Min on a Closed Interval `[a, b]`:**
-  1. Find `f'(x) = 0` → keep ONLY points inside `[a, b]`.
-  2. Calculate `f(x)` at those points **AND at the boundary corners `a` and `b`**.
-  3. Largest value = **Absolute Max**; Smallest = **Absolute Min**!
+Now that you know how to calculate a derivative $f'(x)$, what is it actually *good* for? Think of $f'(x)$ as a **slope-and-speedometer tool** with three real-world jobs:
+1. **Rate of Change (Ex 6.1):** Tells how fast one thing changes compared to another (e.g., as air enters a balloon, how fast does its radius grow?).
+2. **Increasing / Decreasing (Ex 6.2):** Imagine walking left-to-right along a roller-coaster track $y = f(x)$. Where $f'(x) > 0$, you are climbing **uphill** (increasing); where $f'(x) < 0$, you are sliding **downhill** (decreasing).
+3. **Maxima & Minima (Ex 6.3):** At the top of a hill (Maximum) or bottom of a valley (Minimum), the roller-coaster track goes flat for an instant ($f'(x) = 0$). Checking $f''(x)$ tells you if it's a hilltop ($f'' < 0$, sad frown) or a valley ($f'' > 0$, happy smile)!
 
 ---
 
-## 🎯 2. "If You See THIS → Do THIS" Trigger Table
+## 2. 🛠️ The Step-by-Step Method (How to Solve)
 
-| What You See in the Question | Instant Action |
-| :--- | :--- |
-| **"Find rate of change of area/volume when `r = 10`"** (`Ex 6.1`) | Differentiate formula w.r.t. **`t`** (`dA/dt = 2πr · dr/dt`), plug in `dr/dt` and `r = 10`! |
-| **"Marginal Cost / Marginal Revenue at `x = 17`"** (`Ex 6.1 Q15–16`) | Simply find **`C'(x)`** (or `R'(x)`) and put **`x = 17`**! *(1-minute free marks!)* |
-| **"Find intervals where `f(x)` is strictly increasing/decreasing"** (`Ex 6.2`) | Find `f'(x) = 0` → number line → test 1 point in each region for `+` or `-`! |
-| **"Find `a` so `f(x) = x² + ax + 1` is increasing on `[1, 2]`"** (`Ex 6.2 Q14`) | Find `f'(x) = 2x + a`. We need `2x + a ≥ 0` on `[1, 2]` → check smallest `x = 1`: `2(1) + a ≥ 0` ⇒ `a ≥ -2`! |
-| **"Find local max and local min of `f(x)`"** (`Ex 6.3 Q3`) | `f'(x) = 0` → `f''(c)` sign check (`< 0` max, `> 0` min) → plug `c` back into **`f(x)`** for the value! |
-| **"Word problem / Case Study: Maximise Volume/Area given fixed Perimeter/Surface Area"** (`Ex 6.3 Q19–26`) | Use the **given constraint** to eliminate one variable (`y` in terms of `x`), write `Volume(x)`, then do `V'(x) = 0` & `V''(x) < 0`! |
+### Method A: Intervals of Increasing / Decreasing (Ex 6.2)
+1. Differentiate $f(x)$ to find $f'(x)$ and factorize it completely.
+2. Solve $f'(x) = 0$ to find the critical points and mark them on a number line.
+3. Test one easy number inside each sub-interval to check the sign of $f'(x)$:
+   - $f'(x) > 0 \Rightarrow$ **Strictly Increasing**
+   - $f'(x) < 0 \Rightarrow$ **Strictly Decreasing**
 
----
-
-## 📝 3. Board Step-Marking Blueprints
-
-### Blueprint A: Increasing/Decreasing Intervals *(NCERT Ex 6.2 Q6)*
-**Question:** Find intervals where `f(x) = 2x³ - 3x² - 36x + 7` is strictly increasing or decreasing.
-1. **Differentiate (`1 mark`):** `f'(x) = 6x² - 6x - 36 = 6(x² - x - 6) = 6(x - 3)(x + 2)`.
-2. **Critical Points (`0.5 mark`):** `f'(x) = 0` ⇒ `x = -2, 3`.
-3. **Sign Table (`1.5 marks`):**
-   - On `(-∞, -2)` (test `-3`): `6(-)(-) = + > 0` ⇒ **Strictly Increasing**
-   - On `(-2, 3)` (test `0`): `6(-)(+) = - < 0` ⇒ **Strictly Decreasing**
-   - On `(3, ∞)` (test `4`): `6(+)(+) = + > 0` ⇒ **Strictly Increasing**
-4. **Final Conclusion (`0.5 mark`):** Increasing on **`(-∞, -2) ∪ (3, ∞)`**, Decreasing on **`(-2, 3)`**.
-
-### Blueprint B: Rate of Change *(NCERT Ex 6.1 Q8)*
-1. State variables: Let radius = `r`, volume `V = (4/3)πr³`. Given `dV/dt = 900 cm³/s`, find `dr/dt` at `r = 15`. *(1 mark)*
-2. Differentiate: `dV/dt = 4πr² (dr/dt)`. *(1 mark)*
-3. Plug in: `900 = 4π(15)² (dr/dt) = 900π (dr/dt)` ⇒ `dr/dt =` **`1/π cm/s`**. *(1 mark)*
+### Method B: Local Maxima / Minima via 2nd Derivative Test (Ex 6.3)
+1. Find $f'(x)$ and solve $f'(x) = 0$ to get critical points $x = c$.
+2. Find $f''(x)$ and evaluate $f''(c)$:
+   - If $f''(c) < 0 \Rightarrow$ $c$ is a point of **Local Maxima** (Max value $= f(c)$).
+   - If $f''(c) > 0 \Rightarrow$ $c$ is a point of **Local Minima** (Min value $= f(c)$).
+   - (If $f''(c) = 0$, check sign change of $f'(x)$ around $c$.)
 
 ---
 
-## ⚡ 4. CUET 20-Second Shortcut Corner
+## 3. ✍️ Worked Examples (The "Show Me" Phase)
 
-1. **Symmetry Trick for "Rectangle / Triangle inside a Circle / Fixed Perimeter" Word Problems:**
-   - **Maximum area rectangle** of fixed perimeter = **SQUARE**!
-   - **Maximum area rectangle inscribed in a circle of radius `R`** = **SQUARE** of side `R√2`, Area = **`2R²`**!
-   - **Maximum perimeter** rectangle of fixed area = **SQUARE**!
-   - **Two numbers with sum `S` and maximum product `xy`:** Always **half-half (`x = y = S/2`)**!
-   - *(In CUET MCQs, you can answer Case-Study optimization questions in 5 seconds using symmetry!)*
-2. **Maximum Value of `a sin x + b cos x`:**
-   - Always **`+√(a² + b²)`**, Minimum = **`-√(a² + b²)`**! *(Zero calculus needed!)*
-3. **Quick Sign Check for `f(x) = x + 1/x`:**
-   - Local Min at `x = 1` (`value = 2`), Local Max at `x = -1` (`value = -2`)! *(Notice Local Min `2` > Local Max `-2` — classic CUET conceptual trap!)*
-4. **Plug-in Test for Increasing/Decreasing MCQs:**
-   - Pick any point in the option's interval and check `f'(x)`! If `f'(x) < 0` when the question asks for "increasing", cross out that option immediately!
+### Example 1 (Easy) — NCERT Example 6
+**Question:** The total revenue in Rupees received from the sale of $x$ units of a product is given by $R(x) = 3x^2 + 36x + 5$. Find the marginal revenue, when $x = 5$, where by marginal revenue we mean the rate of change of total revenue with respect to the number of items sold at an instant.
+
+**Solution:**
+1. Marginal Revenue (MR) is the derivative of $R(x)$ with respect to $x$:
+   $$\text{MR} = \frac{dR}{dx} = \frac{d}{dx}(3x^2 + 36x + 5) = 6x + 36$$
+2. Substitute $x = 5$:
+   $$\text{MR}|_{x=5} = 6(5) + 36 = 30 + 36 = 66$$
+   Hence, the required marginal revenue is **₹66**.
 
 ---
 
-## ⚠️ 5. Top 4 Mistake Traps to Avoid
+### Example 2 (Medium/Board Level) — NCERT Example 13 & Ex 6.2 Q6
+**Question (NCERT Example 13):** Find the intervals in which the function $f$ given by $f(x) = \sin x + \cos x$, $0 \le x \le 2\pi$ is increasing or decreasing.
 
-1. **Mixing up `f''(c) < 0` with Minimum:** Remember the opposite rule: Negative `f''` (`< 0`) = **MAXIMA**; Positive `f''` (`> 0`) = **MINIMA**!
-2. **Writing the *point* `x = c` when the question asks for the *Maximum Value*:** Always plug `c` back into `f(x)` to report `f(c)`!
-3. **Forgetting `-` sign for "decreasing" rate in `Ex 6.1`:** If length `x` decreases at `5 cm/min`, write **`dx/dt = -5`** (NOT `+5`!).
-4. **Forgetting endpoints `[a, b]` in Absolute Max/Min:** Always test `a` and `b` alongside the critical points!
+**Solution (Full Step-Marking Format):**
+1. Differentiate $f(x)$ w.r.t. $x$:
+   $$f'(x) = \cos x - \sin x$$
+2. Set $f'(x) = 0$ to find critical points in $[0, 2\pi]$:
+   $$\cos x - \sin x = 0 \Rightarrow \sin x = \cos x \Rightarrow \tan x = 1$$
+   In $[0, 2\pi]$, this gives $x = \frac{\pi}{4}$ and $x = \frac{5\pi}{4}$.
+3. These points split $[0, 2\pi]$ into three intervals: $[0, \frac{\pi}{4})$, $(\frac{\pi}{4}, \frac{5\pi}{4})$, and $(\frac{5\pi}{4}, 2\pi]$. Check the sign of $f'(x) = \cos x - \sin x$:
+   - In $[0, \frac{\pi}{4})$ (e.g., $x = 0$): $f'(0) = 1 - 0 = 1 > 0 \Rightarrow$ **Increasing**.
+   - In $(\frac{\pi}{4}, \frac{5\pi}{4})$ (e.g., $x = \frac{\pi}{2}$): $f'(\frac{\pi}{2}) = 0 - 1 = -1 < 0 \Rightarrow$ **Decreasing**.
+   - In $(\frac{5\pi}{4}, 2\pi]$ (e.g., $x = \frac{3\pi}{2}$): $f'(\frac{3\pi}{2}) = 0 - (-1) = 1 > 0 \Rightarrow$ **Increasing**.
+4. **Conclusion:** $f$ is increasing on $[0, \frac{\pi}{4}) \cup (\frac{5\pi}{4}, 2\pi]$ and decreasing on $(\frac{\pi}{4}, \frac{5\pi}{4})$.
 
 ---
 
-## ✅ 6. Targeted Must-Do NCERT Checklist (`lemh106.pdf`)
+### Example 3 (Hard/CUET Level) — NCERT Example 29 & Ex 6.3 Q19
+**Question (NCERT Example 29):** An Apache helicopter of enemy is flying along the curve given by $y = x^2 + 7$. A soldier, placed at $(3, 7)$, wants to shoot down the helicopter when it is nearest to him. Find the nearest distance.
 
-Just **13 questions** cover 95% of Boards & CUET:
-- **Ex 6.1:** Q2, Q5, Q7, Q8, Q15, Q16
-- **Ex 6.2:** Q4, Q6(a, c), Q12, Q13, Q14
-- **Ex 6.3:** Q3(i, iii), Q5(i, iii), Q13, Q14, Q19 *(plus Example 29 — Helicopter nearest point!)*
+**Solution:**
+1. Any point on the curve $y = x^2 + 7$ is $(x, x^2 + 7)$. Its distance $D$ from $(3, 7)$ is:
+   $$D = \sqrt{(x - 3)^2 + (x^2 + 7 - 7)^2} = \sqrt{(x - 3)^2 + x^4}$$
+2. Minimizing $D$ is equivalent to minimizing $f(x) = D^2 = (x - 3)^2 + x^4$:
+   $$f'(x) = 2(x - 3) + 4x^3 = 4x^3 + 2x - 6 = 2(x - 1)(2x^2 + 2x + 3)$$
+3. Set $f'(x) = 0$: Since $2x^2 + 2x + 3 = 0$ has discriminant $4 - 24 < 0$ (no real roots), the only real critical point is $x = 1$.
+4. Check second derivative $f''(x) = 12x^2 + 2$: at $x = 1$, $f''(1) = 14 > 0$, confirming a minimum!
+5. Substitute $x = 1$ back into $D$:
+   $$D_{\min} = \sqrt{(1 - 3)^2 + 1^4} = \sqrt{4 + 1} = \sqrt{5} \text{ units}$$
 
 ---
 
-## 💪 7. 5-Question Confidence Check
+## 4. ⚡ The CUET 60-Second Kill
 
-1. Total revenue `R(x) = 3x² + 36x + 5`. Find the marginal revenue when `x = 5` *(Ex 6.1 Q16 style)*.
-2. Find the interval in which `f(x) = x² - 4x + 6` is strictly increasing *(Ex 6.2 Q4)*.
-3. Find the local maximum and local minimum values of `f(x) = x³ - 3x`.
-4. Find two positive numbers whose sum is `16` and the sum of whose cubes is minimum *(Ex 6.3 Q14)*.
-5. What is the maximum value of `3 sin x + 4 cos x`?
+1. **Shortcut 1 — Symmetry Rule for Optimization Word Problems:**
+   In CUET MCQs asking for maximum/minimum geometry values:
+   - Rectangle of fixed perimeter with maximum area $\Rightarrow$ **Square**!
+   - Rectangle inscribed in a circle of radius $R$ with maximum area $\Rightarrow$ **Square** of area $2R^2$!
+   - Two positive numbers with fixed sum $S$ and maximum product $xy$ (or minimum sum of squares $x^2 + y^2$) $\Rightarrow$ **Split half-and-half ($x = y = \frac{S}{2}$)**!
+2. **Shortcut 2 — Option Testing & Trig Bounds:**
+   - For *"On which interval is $f(x)$ decreasing?"*, pick one test point inside each option's interval and plug it into $f'(x)$. Any interval giving $f'(x) > 0$ is eliminated in 5 seconds!
+   - Maximum value of $a\sin x + b\cos x$ is always $\sqrt{a^2 + b^2}$, and minimum is $-\sqrt{a^2 + b^2}$ — zero calculus needed!
+
+---
+
+## 5. 🚨 The Red Zone (Traps to Avoid)
+
+- **Trap #1 (Swapping $f'' < 0$ and Minimum):** Students think "$< 0$ means smaller = minimum". WRONG! $f''(c) < 0$ means **Local MAXIMA**; $f''(c) > 0$ means **Local MINIMA**.
+- **Trap #2 (Reporting $x = c$ instead of $f(c)$):** If the question asks for *"the maximum value"*, you must plug $c$ back into $f(x)$ to find $f(c)$!
+- **Trap #3 (Missing the Minus Sign in Decreasing Rates):** In Ex 6.1 Q7, *"length $x$ is decreasing at $5$ cm/min"* means $\frac{dx}{dt} = -5$, not $+5$.
+- **Trap #4 (Forgetting Endpoints in Absolute Max/Min):** On a closed interval $[a, b]$, you must compare $f(a)$ and $f(b)$ along with the critical points!
+
+---
+
+## 6. 🎯 Your Turn (Practice)
+
+1. **(Easy — NCERT Ex 6.1 Q8):** A balloon, which always remains spherical on inflation, is being inflated by pumping in $900$ cubic centimetres of gas per second. Find the rate at which the radius of the balloon increases when the radius is $15$ cm.
+2. **(Board-Level — NCERT Ex 6.2 Q4):** Find the intervals in which the function $f$ given by $f(x) = x^2 - 4x + 6$ is (a) strictly increasing, (b) strictly decreasing.
+3. **(CUET MCQ — NCERT Ex 6.2 Q13):** On which of the following intervals is the function $f$ given by $f(x) = x^{100} + \sin x - 1$ decreasing?
+   (A) $(0, 1)$   (B) $(\frac{\pi}{2}, \pi)$   (C) $(0, \frac{\pi}{2})$   (D) None of these
 
 <details>
-<summary><b>🔓 Click to Check Answers</b></summary>
+<summary><b>Click to Reveal Answers & Explanations</b></summary>
 
-1. `MR = R'(x) = 6x + 36`. At `x = 5`: `6(5) + 36 =` **`66`**.
-2. `f'(x) = 2x - 4 > 0` ⇒ `x > 2` ⇒ **`(2, ∞)`**.
-3. `f'(x) = 3x² - 3 = 0` ⇒ `x = ±1`. `f''(x) = 6x`. At `x = -1`, `f''(-1) = -6 < 0` ⇒ Local Max = `(-1)³ - 3(-1) =` **`2`**. At `x = 1`, `f''(1) = 6 > 0` ⇒ Local Min = `1 - 3 =` **`-2`**.
-4. By symmetry (`x + y = 16`, symmetric in `x, y`), **`8` and `8`**! (Check: `S(x) = x³ + (16-x)³` ⇒ `S'(x) = 3x² - 3(16-x)² = 0` ⇒ `x = 8`, `S''(8) > 0`.)
-5. `√(3² + 4²) =` **`5`**.
+1. $V = \frac{4}{3}\pi r^3 \Rightarrow \frac{dV}{dt} = 4\pi r^2 \frac{dr}{dt}$. Given $\frac{dV}{dt} = 900$ and $r = 15$: $900 = 4\pi(225)\frac{dr}{dt} = 900\pi \frac{dr}{dt} \Rightarrow \frac{dr}{dt} = \frac{1}{\pi}$ cm/s.
+2. $f'(x) = 2x - 4 = 2(x - 2)$. $f'(x) = 0 \Rightarrow x = 2$. For $x > 2$, $f'(x) > 0$ so strictly increasing on $(2, \infty)$; for $x < 2$, $f'(x) < 0$ so strictly decreasing on $(-\infty, 2)$.
+3. **(D) None of these**. $f'(x) = 100x^{99} + \cos x$. On $(0, 1)$, $100x^{99} > 0$ and $\cos x > 0$. On $(\frac{\pi}{2}, \pi)$, $x > 1$ so $100x^{99} > 100$ while $\cos x \ge -1$, so $f'(x) > 0$ on ALL three intervals!
 
 </details>

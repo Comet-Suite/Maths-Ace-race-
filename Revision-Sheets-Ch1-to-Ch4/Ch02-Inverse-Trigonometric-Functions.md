@@ -1,126 +1,124 @@
-# 📐 Chapter 2: Inverse Trigonometric Functions — Confidence Revision Sheet
+# Chapter 2: Inverse Trigonometric Functions — Master Learning Sheet
 
-> **NCERT Book File:** `lemh102.pdf`  
-> **Board Weightage:** Part of **Unit I (8 Marks total with Ch 1)** — usually 1–2 MCQs + one 2-mark or 3-mark simplifying question!  
-> **CUET Weightage:** **2–3 MCQs (10–15 marks)** — Domain, Principal Value, and `sin⁻¹(sin x)` traps!  
-> **Amol's Anxiety Fix:** Does Trigonometry scare you? Good news: **90% of Chapter 2 doesn't need weird trig identities** — it just needs **ONE range table** and the standard `0°, 30°, 45°, 60°, 90°` table!
+> **NCERT Source:** `lemh102.pdf` (Class 12 Core Maths, Chapter 2) | **Board Weightage:** Unit I (8 Marks combined with Ch 1) | **CUET Role:** 2–3 MCQs (10–15 Marks)
 
 ---
 
-## 🧠 1. Plain-English Core Concepts
+## 1. 🧠 Concept Breakdown (Plain English)
 
-### What is `sin⁻¹(x)`?
-- Normal `sin(30°) = 1/2`: You give an **angle**, it gives a **number**.
-- Inverse `sin⁻¹(1/2) = 30°` (`π/6`): You give a **number**, it gives back the **angle**!
-- **CRITICAL:** `sin⁻¹(x)` is **NOT** `1 / sin(x)`! (`1 / sin x` is `(sin x)⁻¹ = cosec x`.)
+Think of normal trigonometry ($\sin x$) as a **calculator button** where you type in an **angle** (like $\frac{\pi}{6}$ or $30^\circ$) and it spits out a **number** ($\frac{1}{2}$).
 
-### The "Two Teams" Principal Value Trick
-Since `sin(30°) = 1/2` AND `sin(150°) = 1/2`, maths creates a **Principal Value Branch** (a strict VIP room of allowed angles) so there is only **ONE** right answer.
+**Inverse Trigonometry** ($\sin^{-1} x$) is the **Reverse Button**: you type in the **number** ($\frac{1}{2}$), and it tells you the **angle** ($\frac{\pi}{6}$).
 
-Split the 6 functions into **2 simple teams**:
-
-| Team | Functions | Allowed Angles (Range) | What If Input Is Negative? (`-x`) |
-| :--- | :--- | :--- | :--- |
-| **Team A** *(Right Half of Circle)* | `sin⁻¹x`<br>`cosec⁻¹x`<br>`tan⁻¹x` | `[-π/2, π/2]`<br>`[-π/2, π/2] - {0}`<br>`(-π/2, π/2)` | **Minus just pops outside!**<br>`sin⁻¹(-1/2) = -sin⁻¹(1/2) = -π/6`<br>`tan⁻¹(-1) = -π/4` |
-| **Team B** *(Top Half of Circle)* | `cos⁻¹x`<br>`sec⁻¹x`<br>`cot⁻¹x` | `[0, π]`<br>`[0, π] - {π/2}`<br>`(0, π)` | **Subtract from `π`!**<br>`cos⁻¹(-1/2) = π - cos⁻¹(1/2) = π - π/3 = 2π/3`<br>`cot⁻¹(-√3) = π - π/6 = 5π/6` |
-
-### Quick Angle Cheat Table (Radians!)
-| Angle | `0` | `π/6` (30°) | `π/4` (45°) | `π/3` (60°) | `π/2` (90°) |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **`sin`** | `0` | `1/2` | `1/√2` | `√3/2` | `1` |
-| **`cos`** | `1` | `√3/2` | `1/√2` | `1/2` | `0` |
-| **`tan`** | `0` | `1/√3` | `1` | `√3` | `∞` |
+Why is there a catch? Because $\sin(30^\circ) = \frac{1}{2}$, $\sin(150^\circ) = \frac{1}{2}$, and $\sin(390^\circ) = \frac{1}{2}$! A function cannot give 10 different answers for one input. So NCERT restricts each inverse function to a strict **Principal Value Branch** (a "VIP Angle Room") so there is always **one clean answer**:
+- **Team A (Odd / Right Half-Circle):** $\sin^{-1} x \in [-\frac{\pi}{2}, \frac{\pi}{2}]$, $\tan^{-1} x \in (-\frac{\pi}{2}, \frac{\pi}{2})$, $\text{cosec}^{-1} x \in [-\frac{\pi}{2}, \frac{\pi}{2}] - \{0\}$.
+- **Team B ($\pi$-Team / Top Half-Circle):** $\cos^{-1} x \in [0, \pi]$, $\cot^{-1} x \in (0, \pi)$, $\sec^{-1} x \in [0, \pi] - \{\frac{\pi}{2}\}$.
 
 ---
 
-## 🎯 2. "If You See THIS → Do THIS" Trigger Table
+## 2. 🛠️ The Step-by-Step Method (How to Solve)
 
-| What You See in the Question | Instant Action |
-| :--- | :--- |
-| **Negative inside `sin⁻¹`, `tan⁻¹`, `cosec⁻¹`** | Pull `-` outside: `sin⁻¹(-1/2) = -π/6`. Done! |
-| **Negative inside `cos⁻¹`, `sec⁻¹`, `cot⁻¹`** | Do `π - positive angle`: `cos⁻¹(-1/√2) = π - π/4 = 3π/4`. |
-| **`sin⁻¹(sin θ)` or `cos⁻¹(cos θ)` where `θ` is OUTSIDE range** | **DO NOT cancel blindly!** Bring `θ` inside the range using `π ± α` or `2π ± α`. *(See Trap #1 below!)* |
-| **Domain of `sin⁻¹(2x - 1)` or `cos⁻¹(x² - 4)`** | Sandwich the inside expression between `-1` and `1`: `-1 ≤ inside ≤ 1`, then solve for `x`! |
-| **`√(1 - x²)` or `√(a² - x²)`** | Substitute **`x = a sin θ`** (or `a cos θ`). |
-| **`√(1 + x²)` or `√(a² + x²)`** | Substitute **`x = a tan θ`**. |
-| **`√(x² - 1)` or `√(x² - a²)`** | Substitute **`x = a sec θ`** *(NCERT Example 5)*. |
-| **`(1 - cos x) / (1 + cos x)` inside `tan⁻¹√(...)`** | Use `1 - cos x = 2sin²(x/2)` and `1 + cos x = 2cos²(x/2)` ⇒ simplifies to `tan⁻¹(tan(x/2)) = x/2`! *(NCERT Ex 2.2 Q4)* |
-| **`(cos x - sin x) / (cos x + sin x)` inside `tan⁻¹`** | Divide numerator & denominator by **`cos x`** ⇒ `tan⁻¹((1 - tan x)/(1 + tan x)) = tan⁻¹(tan(π/4 - x)) = π/4 - x`! *(NCERT Ex 2.2 Q5 & Example 4)* |
+### Method A: Finding Principal Value (Ex 2.1)
+1. **Name it $y$:** Write $y = \sin^{-1}(\text{value})$ (or whichever function is given), so $\sin y = \text{value}$.
+2. **Handle the minus sign using the Two-Team Rule:**
+   - If the function is in **Team A** ($\sin^{-1}, \tan^{-1}, \text{cosec}^{-1}$), pull the minus sign straight outside: $\sin^{-1}(-x) = -\sin^{-1}(x)$.
+   - If the function is in **Team B** ($\cos^{-1}, \sec^{-1}, \cot^{-1}$), subtract from $\pi$: $\cos^{-1}(-x) = \pi - \cos^{-1}(x)$.
+3. **Check the VIP Room:** Verify your final angle lies inside that function's Principal Value Branch!
 
----
-
-## 📝 3. Board Step-Marking Blueprints
-
-### Blueprint A: Principal Value Sum (e.g., `tan⁻¹(1) + cos⁻¹(-1/2) + sin⁻¹(-1/2)` — NCERT Ex 2.1 Q11)
-1. **Solve each piece separately** and mention its principal value branch:
-   - `tan⁻¹(1) = π/4` *(since `π/4 ∈ (-π/2, π/2)`)*
-   - `cos⁻¹(-1/2) = π - cos⁻¹(1/2) = π - π/3 = 2π/3` *(since `2π/3 ∈ [0, π]`)*
-   - `sin⁻¹(-1/2) = -sin⁻¹(1/2) = -π/6` *(since `-π/6 ∈ [-π/2, π/2]`)*
-2. **Add neatly:** `π/4 + 2π/3 - π/6 = (3π + 8π - 2π)/12 = 9π/12 = 3π/4`.
-
-### Blueprint B: Simplest Form (`tan⁻¹(√((1 - cos x)/(1 + cos x)))`, `0 < x < π` — NCERT Ex 2.2 Q4)
-1. Write half-angle formulas: `1 - cos x = 2sin²(x/2)` and `1 + cos x = 2cos²(x/2)`.
-2. Cancel `2`: `tan⁻¹(√(tan²(x/2)))`.
-3. Check interval: `0 < x < π` ⇒ `0 < x/2 < π/2` (1st quadrant, so `tan(x/2) > 0`).
-4. Answer: `tan⁻¹(tan(x/2)) = x/2`.
+### Method B: Simplifying Algebraic Expressions (Ex 2.2)
+1. Look at the square root or trig pattern inside the bracket and pick the matching substitution:
+   - See $\sqrt{a^2 - x^2}$? Put $x = a\sin\theta$ or $x = a\cos\theta$.
+   - See $\sqrt{a^2 + x^2}$? Put $x = a\tan\theta$.
+   - See $\sqrt{x^2 - a^2}$? Put $x = a\sec\theta$.
+   - See $\frac{1 - \cos x}{1 + \cos x}$? Use $1 - \cos x = 2\sin^2(\frac{x}{2})$ and $1 + \cos x = 2\cos^2(\frac{x}{2})$.
+2. Simplify until the inside matches the outside inverse function (e.g., $\tan^{-1}(\tan\theta) = \theta$), then substitute $\theta$ back in terms of $x$.
 
 ---
 
-## ⚡ 4. CUET 20-Second Shortcut Corner
+## 3. ✍️ Worked Examples (The "Show Me" Phase)
 
-1. **The `sin⁻¹(sin θ)` Range-Fix Trick (Guaranteed CUET Question!):**
-   - Example: Find `cos⁻¹(cos(13π/6))` *(NCERT Misc Q1)*.
-   - `13π/6` is NOT in `[0, π]`. Write `13π/6 = 2π + π/6`. Since `cos(2π + π/6) = cos(π/6)`, answer = **`π/6`**!
-   - Example: Find `tan⁻¹(tan(7π/6))` *(NCERT Misc Q2)*.
-   - `7π/6` is NOT in `(-π/2, π/2)`. Write `7π/6 = π + π/6`. Since `tan(π + π/6) = tan(π/6)`, answer = **`π/6`**!
-   - Example: Find `sin⁻¹(sin(3π/5))`.
-   - `3π/5 = 108°` is NOT in `[-90°, 90°]`. Use `sin(π - θ) = sin θ` ⇒ `sin(π - 3π/5) = sin(2π/5)` ⇒ answer = **`2π/5`**!
-2. **Option-Check Trick for Equations (`sin⁻¹(1 - x) - 2sin⁻¹x = π/2`, NCERT Misc Q14):**
-   - **Never solve algebraically in CUET!** Just plug in the 4 options (`x = 0`, `x = 1/2`, `x = 1`).
-   - Test `x = 0`: `sin⁻¹(1) - 2sin⁻¹(0) = π/2 - 0 = π/2` ✅!
-   - Test `x = 1/2`: `sin⁻¹(1/2) - 2sin⁻¹(1/2) = -π/6 ≠ π/2` ❌!
-   - Answer is **`x = 0`** in 10 seconds!
-3. **Triangle Trick for Mixed Functions (e.g., `sin(tan⁻¹ x)`, NCERT Misc Q13):**
-   - Put `tan⁻¹x = θ` ⇒ `tan θ = x/1` (Opposite = `x`, Adjacent = `1`, Hypotenuse = `√(1 + x²)`).
-   - So `sin θ = Opposite / Hypotenuse = x / √(1 + x²)`! Done in 10 seconds!
+### Example 1 (Easy) — NCERT Example 2
+**Question:** Find the principal value of $\cot^{-1}(\frac{-1}{\sqrt{3}})$.
+
+**Solution:**
+1. Let $y = \cot^{-1}(\frac{-1}{\sqrt{3}})$. Then:
+   $$\cot y = -\frac{1}{\sqrt{3}} = -\cot(\frac{\pi}{3})$$
+2. Since $\cot^{-1}$ belongs to **Team B**, its principal value branch is $(0, \pi)$. Use $\cot(\pi - \theta) = -\cot\theta$:
+   $$\cot y = \cot(\pi - \frac{\pi}{3}) = \cot(\frac{2\pi}{3})$$
+3. Since $\frac{2\pi}{3} \in (0, \pi)$, the principal value of $\cot^{-1}(\frac{-1}{\sqrt{3}})$ is:
+   $$\frac{2\pi}{3}$$
 
 ---
 
-## ⚠️ 5. Top 4 Mistake Traps to Avoid
+### Example 2 (Medium/Board Level) — NCERT Example 4
+**Question:** Express $\tan^{-1}(\frac{\cos x}{1 - \sin x})$, $-\frac{3\pi}{2} < x < \frac{\pi}{2}$ in the simplest form.
 
-1. **Blindly cancelling `sin⁻¹(sin(2π/3)) = 2π/3`:** WRONG! `2π/3` is outside `[-π/2, π/2]`. Correct answer is `π - 2π/3 = π/3`.
-2. **Using `cos⁻¹(-x) = -cos⁻¹x`:** WRONG! `cos⁻¹`, `sec⁻¹`, `cot⁻¹` are **Team B (`π - ...`)**!
-3. **Square brackets vs Round brackets in Range MCQs:**
-   - `sin⁻¹` & `cos⁻¹` include endpoints **`[ ]`** (`-π/2 ≤ y ≤ π/2`, `0 ≤ y ≤ π`).
-   - `tan⁻¹` & `cot⁻¹` exclude endpoints **`( )`** (`-π/2 < y < π/2`, `0 < y < π`).
-4. **Forgetting `sin⁻¹x + cos⁻¹x = π/2`:** Whenever a CUET question has `sin⁻¹(...) + cos⁻¹(...)` with the *same* angle/number inside `[-1, 1]`, it instantly collapses to **`π/2`**!
-
----
-
-## ✅ 6. Targeted Must-Do NCERT Checklist (`lemh102.pdf`)
-
-Just **11 questions** lock down the entire chapter:
-- **Ex 2.1:** Q1, Q5, Q9, Q11, Q12, Q14
-- **Ex 2.2:** Q4, Q5, Q6, Q8
-- **Misc Ex:** Q1, Q2, Q13, Q14 *(plus Examples 4 & 5)*
+**Solution (Full Step-Marking Format):**
+1. Rewrite $\cos x$ and $1 - \sin x$ using half-angle identities $\cos x = \cos^2(\frac{x}{2}) - \sin^2(\frac{x}{2})$ and $1 = \cos^2(\frac{x}{2}) + \sin^2(\frac{x}{2})$, $\sin x = 2\sin(\frac{x}{2})\cos(\frac{x}{2})$:
+   $$\tan^{-1}(\frac{\cos^2(\frac{x}{2}) - \sin^2(\frac{x}{2})}{\cos^2(\frac{x}{2}) + \sin^2(\frac{x}{2}) - 2\sin(\frac{x}{2})\cos(\frac{x}{2})})$$
+2. Factor numerator as $(a + b)(a - b)$ and denominator as $(a - b)^2$:
+   $$= \tan^{-1}(\frac{(\cos(\frac{x}{2}) + \sin(\frac{x}{2}))(\cos(\frac{x}{2}) - \sin(\frac{x}{2}))}{(\cos(\frac{x}{2}) - \sin(\frac{x}{2}))^2}) = \tan^{-1}(\frac{\cos(\frac{x}{2}) + \sin(\frac{x}{2})}{\cos(\frac{x}{2}) - \sin(\frac{x}{2})})$$
+3. Divide numerator and denominator by $\cos(\frac{x}{2})$:
+   $$= \tan^{-1}(\frac{1 + \tan(\frac{x}{2})}{1 - \tan(\frac{x}{2})}) = \tan^{-1}(\tan(\frac{\pi}{4} + \frac{x}{2}))$$
+4. Check the interval: since $-\frac{3\pi}{2} < x < \frac{\pi}{2}$, dividing by $2$ and adding $\frac{\pi}{4}$ gives:
+   $$-\frac{\pi}{2} < \frac{\pi}{4} + \frac{x}{2} < \frac{\pi}{2}$$
+   which lies inside the principal branch $(-\frac{\pi}{2}, \frac{\pi}{2})$ of $\tan^{-1}$. Thus the simplest form is:
+   $$\frac{\pi}{4} + \frac{x}{2}$$
 
 ---
 
-## 💪 7. 5-Question Confidence Check
+### Example 3 (Hard/CUET Level) — NCERT Miscellaneous Exercise, Q1 & Q2
+**Question:** Find the value of (i) $\cos^{-1}(\cos(\frac{13\pi}{6}))$ and (ii) $\tan^{-1}(\tan(\frac{7\pi}{6}))$.
 
-1. Find the principal value of `cos⁻¹(-√3 / 2)`.
-2. Find the value of `tan⁻¹(√3) - sec⁻¹(-2)` *(NCERT Ex 2.1 Q14)*.
-3. Evaluate `sin(π/3 - sin⁻¹(-1/2))`.
-4. Find the domain of `f(x) = sin⁻¹(2x - 3)`.
-5. Evaluate `sin⁻¹(sin(5π/6))`.
+**Solution:**
+- **(i)** Beware! $\frac{13\pi}{6}$ is **not** in $[0, \pi]$, so you cannot write $\frac{13\pi}{6}$. Rewrite using $2\pi$:
+  $$\frac{13\pi}{6} = 2\pi + \frac{\pi}{6}$$
+  $$\cos(2\pi + \frac{\pi}{6}) = \cos(\frac{\pi}{6})$$
+  Since $\frac{\pi}{6} \in [0, \pi]$, we get:
+  $$\cos^{-1}(\cos(\frac{13\pi}{6})) = \cos^{-1}(\cos(\frac{\pi}{6})) = \frac{\pi}{6}$$
+- **(ii)** Beware! $\frac{7\pi}{6}$ is **not** in $(-\frac{\pi}{2}, \frac{\pi}{2})$. Rewrite using $\pi$:
+  $$\frac{7\pi}{6} = \pi + \frac{\pi}{6}$$
+  $$\tan(\pi + \frac{\pi}{6}) = \tan(\frac{\pi}{6})$$
+  Since $\frac{\pi}{6} \in (-\frac{\pi}{2}, \frac{\pi}{2})$, we get:
+  $$\tan^{-1}(\tan(\frac{7\pi}{6})) = \tan^{-1}(\tan(\frac{\pi}{6})) = \frac{\pi}{6}$$
+
+---
+
+## 4. ⚡ The CUET 60-Second Kill
+
+1. **Shortcut 1 — The Right-Triangle Trick for Mixed Functions (NCERT Misc Q13):**
+   If CUET asks for $\sin(\tan^{-1} x)$ or $\cos(\sin^{-1} x)$, draw a quick right triangle! For $\theta = \tan^{-1} x$, set $\tan\theta = \frac{x}{1}$ (Opposite $= x$, Adjacent $= 1$), so Hypotenuse $= \sqrt{1 + x^2}$. Instantly read off:
+   $$\sin(\tan^{-1} x) = \frac{x}{\sqrt{1 + x^2}}$$
+   Done in 10 seconds without any identities!
+2. **Shortcut 2 — Option Plug-in for Equations (NCERT Misc Q14):**
+   For equations like $\sin^{-1}(1 - x) - 2\sin^{-1} x = \frac{\pi}{2}$, **never solve algebraically in CUET**. Plug the 4 options directly!
+   - Test $x = 0$: $\sin^{-1}(1) - 2\sin^{-1}(0) = \frac{\pi}{2} - 0 = \frac{\pi}{2}$ (True!).
+   - Test $x = \frac{1}{2}$: $\sin^{-1}(\frac{1}{2}) - 2\sin^{-1}(\frac{1}{2}) = -\frac{\pi}{6} \neq \frac{\pi}{2}$ (False!).
+   Answer $x = 0$ found in 10 seconds.
+
+---
+
+## 5. 🚨 The Red Zone (Traps to Avoid)
+
+- **Trap #1 (Blind Cancellation):** Writing $\sin^{-1}(\sin(\frac{2\pi}{3})) = \frac{2\pi}{3}$ is the **#1 mistake**! Always check if the angle is inside the Principal Value Branch first. Here $\sin(\frac{2\pi}{3}) = \sin(\pi - \frac{\pi}{3}) = \sin(\frac{\pi}{3})$, so the answer is $\frac{\pi}{3}$.
+- **Trap #2 (Wrong Minus Rule):** Writing $\cos^{-1}(-\frac{1}{2}) = -\frac{\pi}{3}$ is wrong! Team B ($\cos^{-1}, \sec^{-1}, \cot^{-1}$) ALWAYS uses $\pi - \theta$, so $\cos^{-1}(-\frac{1}{2}) = \pi - \frac{\pi}{3} = \frac{2\pi}{3}$.
+- **Trap #3 (Confusing $\sin^{-1} x$ with $(\sin x)^{-1}$):** NCERT explicitly warns in Section 2.2 that $\sin^{-1} x \neq \frac{1}{\sin x}$. The reciprocal of $\sin x$ is $(\sin x)^{-1} = \text{cosec } x$.
+- **Trap #4 (Open vs Closed Brackets in Range MCQs):** $\sin^{-1}$ and $\cos^{-1}$ have closed brackets $[-\frac{\pi}{2}, \frac{\pi}{2}]$ and $[0, \pi]$, while $\tan^{-1}$ and $\cot^{-1}$ have open brackets $(-\frac{\pi}{2}, \frac{\pi}{2})$ and $(0, \pi)$.
+
+---
+
+## 6. 🎯 Your Turn (Practice)
+
+1. **(Easy — NCERT Ex 2.1 Q11):** Find the value of $\tan^{-1}(1) + \cos^{-1}(-\frac{1}{2}) + \sin^{-1}(-\frac{1}{2})$.
+2. **(Board-Level — NCERT Ex 2.2 Q4):** Write $\tan^{-1}(\sqrt{\frac{1 - \cos x}{1 + \cos x}})$, $0 < x < \pi$ in the simplest form.
+3. **(CUET MCQ — NCERT Ex 2.1 Q14):** $\tan^{-1}(\sqrt{3}) - \sec^{-1}(-2)$ is equal to:
+   (A) $\pi$   (B) $-\frac{\pi}{3}$   (C) $\frac{\pi}{3}$   (D) $\frac{2\pi}{3}$
 
 <details>
-<summary><b>🔓 Click to Check Answers</b></summary>
+<summary><b>Click to Reveal Answers & Explanations</b></summary>
 
-1. Team B (`π -`): `π - cos⁻¹(√3/2) = π - π/6 = 5π/6`.
-2. `tan⁻¹(√3) = π/3`. `sec⁻¹(-2) = π - sec⁻¹(2) = π - π/3 = 2π/3`. So `π/3 - 2π/3 = -π/3`.
-3. `sin⁻¹(-1/2) = -π/6`. Inside becomes `π/3 - (-π/6) = π/2`. `sin(π/2) = 1`.
-4. `-1 ≤ 2x - 3 ≤ 1` ⇒ `2 ≤ 2x ≤ 4` ⇒ `1 ≤ x ≤ 2`, i.e., **`[1, 2]`**.
-5. `5π/6` is outside `[-π/2, π/2]`. `sin(5π/6) = sin(π - π/6) = sin(π/6)` ⇒ answer = **`π/6`**.
+1. $\tan^{-1}(1) = \frac{\pi}{4}$, $\cos^{-1}(-\frac{1}{2}) = \pi - \frac{\pi}{3} = \frac{2\pi}{3}$, $\sin^{-1}(-\frac{1}{2}) = -\frac{\pi}{6}$. Sum $= \frac{\pi}{4} + \frac{2\pi}{3} - \frac{\pi}{6} = \frac{3\pi + 8\pi - 2\pi}{12} = \frac{9\pi}{12} = \frac{3\pi}{4}$.
+2. Using $1 - \cos x = 2\sin^2(\frac{x}{2})$ and $1 + \cos x = 2\cos^2(\frac{x}{2})$, we get $\tan^{-1}(\sqrt{\tan^2(\frac{x}{2})})$. Since $0 < x < \pi \Rightarrow 0 < \frac{x}{2} < \frac{\pi}{2}$ (first quadrant, $\tan(\frac{x}{2}) > 0$), this equals $\tan^{-1}(\tan(\frac{x}{2})) = \frac{x}{2}$.
+3. **(B) $-\frac{\pi}{3}$**. $\tan^{-1}(\sqrt{3}) = \frac{\pi}{3}$ and $\sec^{-1}(-2) = \pi - \sec^{-1}(2) = \pi - \frac{\pi}{3} = \frac{2\pi}{3}$. Thus $\frac{\pi}{3} - \frac{2\pi}{3} = -\frac{\pi}{3}$.
 
 </details>

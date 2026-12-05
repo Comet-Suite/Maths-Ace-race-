@@ -1,82 +1,28 @@
-# ⚡ 00 — Master Formula & CUET Shortcut Cheat Sheet (Chapters 10 to 13)
+# Formula & CUET Cheat Sheet: Chapters 10 to 13 (Obsidian LaTeX Edition)
 
-> **Total Weightage:** **27 / 80 Board Marks** + **14–18 CUET MCQs** — **ZERO Calculus!**
-
----
-
-## 1️⃣ Chapter 10: Vector Algebra (`lemh204.pdf`)
-
-Let `a = a₁î + a₂ĵ + a₃k̂` and `b = b₁î + b₂ĵ + b₃k̂`.
-
-| Concept | Formula |
-| :--- | :--- |
-| **Magnitude** | `|a| = √(a₁² + a₂² + a₃²)` |
-| **Unit Vector along `a`** | `â = a / |a|` *(Vector of magnitude `k` along `a`: `± k (a / |a|)`)* |
-| **Vector joining `P → Q`** | `PQ = Position(Q) - Position(P) = (x₂-x₁)î + (y₂-y₁)ĵ + (z₂-z₁)k̂` |
-| **Section Formula** | Internal (`m:n`): `(m b + n a)/(m + n)` ; External: `(m b - n a)/(m - n)` |
-| **Dot Product (`a · b`)** | `a₁b₁ + a₂b₂ + a₃b₃` = `|a||b| cos θ` *(Scalar answer!)* |
-| **Perpendicular (`a ⊥ b`)** | **`a · b = 0`** |
-| **Projection of `a` ON `b`** | **`(a · b) / |b|`** *(Denominator = magnitude of the vector **ON** which it falls!)* |
-| **Cross Product (`a × b`)** | `| î  ĵ  k̂ ; a₁ a₂ a₃ ; b₁ b₂ b₃ |` ; `|a × b| = |a||b| sin θ` *(Vector!)* |
-| **Parallel / Collinear (`a ∥ b`)** | **`a × b = 0`** or `a₁/b₁ = a₂/b₂ = a₃/b₃` (`a = λb`) |
-| **Unit Vector `⊥` to both `a, b`** | `± (a × b) / |a × b|` |
-| **Area of Triangle** | `½ |a × b|` *(adjacent sides `a, b`)* ; `½ |AB × AC|` *(vertices `A, B, C`)* |
-| **Area of Parallelogram** | `|a × b|` *(adjacent sides)* ; `½ |d₁ × d₂|` *(diagonals `d₁, d₂`)* |
-| **Scalar Identity Trick** | `|a + b|² = |a|² + |b|² + 2(a · b)` ; `|a - b|² = |a|² + |b|² - 2(a · b)` |
-| **Lagrange's Identity (CUET!)** | **`|a × b|² + (a · b)² = |a|² |b|²`** |
+> **Board Weightage:** 27 / 80 Marks (Unit IV: 14 + Unit V: 5 + Unit VI: 8) | **CUET Role:** 14–18 MCQs (70–90 Marks)
 
 ---
 
-## 2️⃣ Chapter 11: Three Dimensional Geometry (`lemh205.pdf`)
+## Chapter 10: Vector Algebra (`lemh204.pdf`)
+- **Magnitude & Unit Vector:** $|\vec{a}| = \sqrt{a_1^2 + a_2^2 + a_3^2}$, $\hat{a} = \frac{\vec{a}}{|\vec{a}|}$, $\vec{PQ} = Q - P$.
+- **Dot Product:** $\vec{a} \cdot \vec{b} = a_1 b_1 + a_2 b_2 + a_3 b_3 = |\vec{a}||\vec{b}|\cos\theta$. Perpendicular $\iff \vec{a}\cdot\vec{b} = 0$.
+- **Projection of $\vec{a}$ on $\vec{b}$:** $\frac{\vec{a}\cdot\vec{b}}{|\vec{b}|}$.
+- **Cross Product:** $|\vec{a}\times\vec{b}| = |\vec{a}||\vec{b}|\sin\theta$. Parallel $\iff \vec{a}\times\vec{b} = \vec{0}$.
+- **Areas:** Triangle $= \frac{1}{2}|\vec{a}\times\vec{b}|$; Parallelogram (sides) $= |\vec{a}\times\vec{b}|$; Parallelogram (diagonals) $= \frac{1}{2}|\vec{d}_1\times\vec{d}_2|$.
+- **Identities:** $|\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + 2(\vec{a}\cdot\vec{b})$ and $|\vec{a}\times\vec{b}|^2 + (\vec{a}\cdot\vec{b})^2 = |\vec{a}|^2|\vec{b}|^2$.
 
-*(Note: Planes are NOT in the syllabus — only Lines!)*
+## Chapter 11: Three Dimensional Geometry (`lemh205.pdf`)
+- **Direction Cosines:** $l^2 + m^2 + n^2 = 1$, $\sin^2\alpha + \sin^2\beta + \sin^2\gamma = 2$, $l = \frac{a}{\sqrt{a^2+b^2+c^2}}$.
+- **Line Equations:** $\vec{r} = \vec{a} + \lambda\vec{b}$ and $\frac{x - x_1}{a} = \frac{y - y_1}{b} = \frac{z - z_1}{c}$.
+- **Angle:** $\cos\theta = \frac{|\vec{b}_1 \cdot \vec{b}_2|}{|\vec{b}_1||\vec{b}_2|}$. Perpendicular $\iff a_1a_2 + b_1b_2 + c_1c_2 = 0$.
+- **Shortest Distance (Skew):** $d = \frac{|(\vec{a}_2 - \vec{a}_1)\cdot(\vec{b}_1 \times \vec{b}_2)|}{|\vec{b}_1 \times \vec{b}_2|}$ | **(Parallel):** $d = \frac{|\vec{b} \times (\vec{a}_2 - \vec{a}_1)|}{|\vec{b}|}$.
 
-### Direction Cosines (`l, m, n`) & Direction Ratios (`a, b, c`)
-- `l = cos α`, `m = cos β`, `n = cos γ` and **`l² + m² + n² = 1`**
-- **CUET Trap:** `sin²α + sin²β + sin²γ = 2`! *(Because `(1-l²) + (1-m²) + (1-n²) = 3 - 1 = 2`)*
-- From DRs `(a, b, c)` to DCs: `l = ± a / √(a² + b² + c²)`, etc.
-- DRs of line joining `(x₁, y₁, z₁)` & `(x₂, y₂, z₂)`: `(x₂ - x₁, y₂ - y₁, z₂ - z₁)`.
+## Chapter 12: Linear Programming (`lemh206.pdf`)
+- **Corner Point Theorem:** Optimal value of $Z = ax + by$ always occurs at a vertex of the feasible region.
+- **Unbounded Check:** Graph $ax + by < m$ (or $> M$) as a dotted line; no overlap with feasible region $\Rightarrow m$ (or $M$) is optimal.
 
-### Equations of a Line
-- **Passing through `a (x₁, y₁, z₁)` with direction `b (a, b, c)`:**
-  - Vector: **`r = a + λ b`**
-  - Cartesian: **`(x - x₁)/a = (y - y₁)/b = (z - z₁)/c`** *(Standard form: `x, y, z` MUST have coefficient `+1`!)*
-- **Passing through two points `(x₁, y₁, z₁)` and `(x₂, y₂, z₂)`:**
-  - `(x - x₁)/(x₂ - x₁) = (y - y₁)/(y₂ - y₁) = (z - z₁)/(z₂ - z₁)`
-
-### Angle, Perpendicularity & Shortest Distance (`r = a₁ + λb₁`, `r = a₂ + μb₂`)
-- **Angle:** `cos θ = |b₁ · b₂| / (|b₁||b₂|)`
-- **Perpendicular (`L₁ ⊥ L₂`):** `b₁ · b₂ = 0` ⇒ `a₁a₂ + b₁b₂ + c₁c₂ = 0`
-- **Parallel (`L₁ ∥ L₂`):** `a₁/a₂ = b₁/b₂ = c₁/c₂`
-- **Shortest Distance (Skew Lines — 5-Marker!):**
-  **`d = | (a₂ - a₁) · (b₁ × b₂) | / | b₁ × b₂ |`**
-  *(If `d = 0`, the lines **intersect**!)*
-- **Shortest Distance (Parallel Lines, `b₁ = b₂ = b`):**
-  **`d = | b × (a₂ - a₁) | / | b |`**
-
----
-
-## 3️⃣ Chapter 12: Linear Programming (`lemh206.pdf`)
-
-- **Objective Function:** `Z = ax + by` (to Maximise or Minimise).
-- **Corner Point Theorem:** The optimal value ALWAYS happens at a **corner point (vertex)** of the feasible region.
-- **Equal at Two Corners:** Every point on the **line segment** joining those two corners gives the same optimal value!
-- **Unbounded Region Extra Step:**
-  - After finding `M` (max) or `m` (min) at corners, graph `ax + by > M` (for Max) or `ax + by < m` (for Min) as a **dotted line**.
-  - If it has **NO common point** with feasible region ⇒ `M` (or `m`) IS the answer!
-  - If it **overlaps** the feasible region ⇒ **No Maximum / No Minimum**!
-
----
-
-## 4️⃣ Chapter 13: Probability (`lemh207.pdf`)
-
-| Rule / Theorem | Formula |
-| :--- | :--- |
-| **Conditional Probability** | `P(E | F) = P(E ∩ F) / P(F)` *(where `P(F) ≠ 0`)* |
-| **Complement inside Conditional** | `P(E' | F) = 1 - P(E | F)` |
-| **Union (`∪`)** | `P(A ∪ B) = P(A) + P(B) - P(A ∩ B)` |
-| **Multiplication Theorem** | `P(E ∩ F) = P(E) · P(F | E)` |
-| **Independent Events** | **`P(E ∩ F) = P(E) · P(F)`** *(also `P(E | F) = P(E)`)*<br>If `E, F` independent ⇒ `(E', F)`, `(E, F')`, `(E', F')` are ALL independent! |
-| **At Least One (Independent)** | **`P(at least one of A, B) = 1 - P(A') P(B')`** |
-| **Total Probability** | `P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + ... + P(Eₙ)P(A|Eₙ)` |
-| **Bayes' Theorem (5-Marker!)** | `P(Eᵢ | A) = [ P(Eᵢ) P(A | Eᵢ) ] / [ Σ P(Eⱼ) P(A | Eⱼ) ]` |
+## Chapter 13: Probability (`lemh207.pdf`)
+- **Conditional:** $P(E \mid F) = \frac{P(E \cap F)}{P(F)}$ ($P(F) \neq 0$).
+- **Independent:** $P(A \cap B) = P(A)P(B)$, and $P(\text{at least one}) = 1 - P(A')P(B')$.
+- **Bayes' Theorem:** $P(E_i \mid A) = \frac{P(E_i)P(A \mid E_i)}{\sum_{j=1}^{n} P(E_j)P(A \mid E_j)}$.

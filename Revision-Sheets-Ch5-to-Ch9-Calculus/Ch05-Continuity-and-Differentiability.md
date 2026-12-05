@@ -1,129 +1,116 @@
-# 📈 Chapter 5: Continuity & Differentiability — Confidence Revision Sheet
+# Chapter 5: Continuity and Differentiability — Master Learning Sheet
 
-> **NCERT Book File:** `lemh105.pdf` *(Rolle's & Mean Value Theorems are REMOVED!)*  
-> **Board Weightage:** **6–8 Marks** (1 Continuity `k` question + 1 Parametric/Log/2nd-order proof + MCQs!)  
-> **CUET Weightage:** **3–4 MCQs (15–20 marks)** — Continuity `k`, Chain Rule, Parametric `dy/dx`, `d²y/dx²`!  
-> **Amol's Anxiety Fix:** Differentiation is **10 times easier than Integration** because there are fixed, mechanical rules — like peeling layers of an onion (`Chain Rule`). Once you know the basic derivative list, you can solve almost ANY differentiation question step by step!
+> **NCERT Source:** `lemh105.pdf` (Class 12 Core Maths, Chapter 5 — Note: Rolle's & Mean Value Theorems are NOT in the 2026–27 syllabus!) | **Board Weightage:** 6–8 Marks | **CUET Role:** 3–4 MCQs (15–20 Marks)
 
 ---
 
-## 🧠 1. Plain-English Core Concepts
+## 1. 🧠 Concept Breakdown (Plain English)
 
-### 1. Continuity (`Ex 5.1`) — "Can You Draw It Without Lifting Your Pen?"
-A function `f(x)` is **continuous at `x = c`** if:
-1. Coming from the **left** (`LHL = lim x→c⁻ f(x)`),
-2. Coming from the **right** (`RHL = lim x→c⁺ f(x)`), and
-3. Standing **at `c`** (`f(c)`),
-**ALL THREE give the EXACT SAME number!** (`LHL = RHL = f(c)`)
-
-### 2. Chain Rule (`Ex 5.2`) — "Peel the Onion from Outside to Inside!"
-Example: Differentiate `sin(x² + 5)`:
-- **Outer layer:** `sin(...)` → derivative is `cos(...)` → keep inside untouched: `cos(x² + 5)`.
-- **Multiply by inner layer's derivative:** `d/dx(x² + 5) = 2x`.
-- **Final answer:** `2x cos(x² + 5)`.
-
-### 3. Implicit Functions (`Ex 5.3`) — "`y` Is Mixed Inside `x`"
-Just differentiate EVERY term w.r.t. `x` normally — **and whenever you differentiate a `y`-term, stick a `(dy/dx)` next to it!**
-- Example: `d/dx(y²) = 2y (dy/dx)` ; `d/dx(sin y) = cos y (dy/dx)` ; `d/dx(xy) = x(dy/dx) + y(1)` *(Product Rule!)*.
-- Then group all `(dy/dx)` terms on the left and divide!
-
-### 4. Logarithmic Differentiation (`Ex 5.5`) — "When Variable Is in the Power!"
-Whenever you see `(something with x)^(something with x)` like `xˣ`, `(sin x)^x`, or `(x)ᶜᵒˢ ˣ`:
-1. Take `log` on both sides (`log y = ...`) so the power drops down in front!
-2. Differentiate both sides (`(1/y)(dy/dx) = ...`).
-3. Multiply by `y` at the end!
-*(WARNING for sums like `y = xˣ + aˣ`: NEVER do `log(A + B) = log A + log B`! Let `y = u + v`, differentiate `u` and `v` separately, then add `du/dx + dv/dx`!)*
-
-### 5. Parametric Form (`Ex 5.6`) & 2nd Derivative (`Ex 5.7`)
-- Given `x = f(t)`, `y = g(t)`: **`dy/dx = (dy/dt) / (dx/dt)`**.
-- **2nd Order Derivative (`y₂` or `d²y/dx²`):** Just differentiate `dy/dx` ONE more time!
+Imagine drawing the graph of a function on paper with a pen:
+- **Continuity:** You can draw right through a point $x = c$ **without lifting your pen**! That means the road coming from the left (**LHL**), the road going out to the right (**RHL**), and the exact dot at $c$ (**$f(c)$**) all meet at the exact same height: $\text{LHL} = \text{RHL} = f(c)$.
+- **Differentiability:** Not only is the road connected without gaps, it is **smooth** (no sharp V-shaped corners like $|x|$!).
+- **Chain Rule:** Think of differentiating a wrapped gift box (like $\sin(x^2 + 5)$). You peel off the **outside wrapper** first ($\sin \to \cos$), keep the inside untouched, and then multiply by the derivative of the **inside** ($2x$).
+- **Logarithmic Differentiation:** Whenever a variable $x$ climbs up into the exponent (like $x^x$ or $(\sin x)^x$), taking $\log$ brings the power safely back down to the ground!
 
 ---
 
-## 🎯 2. "If You See THIS → Do THIS" Trigger Table
+## 2. 🛠️ The Step-by-Step Method (How to Solve)
 
-| What You See in the Question | Instant Action |
-| :--- | :--- |
-| **"Find `k` so that `f(x)` is continuous at `x = c`"** (`Ex 5.1 Q26–29`) | Compute `LHL` (or `RHL`) and `f(c)`, set **`LHL = f(c)`**, solve for `k`! |
-| **"`y = xˣ + (sin x)^cos x`, find `dy/dx`"** (`Ex 5.5 Q6–11`) | Split **`y = u + v`**, take `log` on `u` and `v` SEPARATELY, then `dy/dx = du/dx + dv/dx`! |
-| **"`y = √(sin x + √(sin x + ...))`"** or **big product/quotient** (`Ex 5.5 Q1–2`) | Take **`log`** on both sides — multiplication becomes `+`, division becomes `-`, roots become `½`! |
-| **"`x = a(θ - sin θ), y = a(1 - cos θ)`"** (`Ex 5.6 Q6`) | Find `dx/dθ`, `dy/dθ`, divide, then use **`sin θ = 2sin(θ/2)cos(θ/2)`** & **`1 - cos θ = 2sin²(θ/2)`**! |
-| **"If `y = 3cos(log x) + 4sin(log x)`, show `x²y₂ + xy₁ + y = 0`"** (`Ex 5.7 Q13`) | Find `y₁`, **cross-multiply denominator `x` to left (`x y₁ = ...`) BEFORE differentiating the 2nd time!** Magic! |
-| **"Differentiate `sin²x` w.r.t. `e^(cos x)`"** (`Example 43`) | Let `u = sin²x`, `v = e^(cos x)`. Answer = **`(du/dx) / (dv/dx)`**! |
+### Method A: Checking Continuity / Finding $k$ at $x = c$ (Ex 5.1)
+1. Compute $f(c)$ directly from the $=$ piece.
+2. Compute Left-Hand Limit: $\lim_{h \to 0} f(c - h)$ and Right-Hand Limit: $\lim_{h \to 0} f(c + h)$.
+3. Set $\text{LHL} = \text{RHL} = f(c)$ and solve for $k$.
 
----
-
-## 📝 3. Board Step-Marking Blueprints
-
-### Blueprint A: Continuity `k` Question *(NCERT Ex 5.1 Q26)*
-**Question:** Find `k` if `f(x) = (k cos x)/(π - 2x)` for `x ≠ π/2`, and `3` for `x = π/2`, is continuous at `x = π/2`.
-1. Write `f(π/2) = 3`. *(0.5 mark)*
-2. Write limit with substitution `x = π/2 + h` (as `h → 0`):  
-   `lim(h→0) [ k cos(π/2 + h) ] / [ π - 2(π/2 + h) ] = lim(h→0) (-k sin h) / (-2h) = k/2 · lim(h→0) (sin h / h) = k/2`. *(2 marks)*
-3. Equate `lim f(x) = f(π/2)` ⇒ `k/2 = 3` ⇒ **`k = 6`**. *(0.5 mark)*
-
-### Blueprint B: `x² y₂ + x y₁ + y = 0` Proof *(NCERT Ex 5.7 Q13)*
-1. `y₁ = [-3 sin(log x) + 4 cos(log x)] / x`. *(1 mark)*
-2. **Multiply by `x`:** `x y₁ = -3 sin(log x) + 4 cos(log x)`. *(0.5 mark — makes step 3 super clean!)*
-3. Differentiate again (Product rule on left):  
-   `x y₂ + y₁(1) = [-3 cos(log x) - 4 sin(log x)] / x = -y / x`. *(1.5 marks)*
-4. Multiply by `x`: `x² y₂ + x y₁ = -y` ⇒ `x² y₂ + x y₁ + y = 0`. *(1 mark)*
+### Method B: Differentiation Toolkit (Ex 5.2 – 5.7)
+1. **Standard / Chain Rule:** Differentiate outer function, multiply by derivative of inner expression.
+2. **Implicit ($x, y$ mixed):** Differentiate every term w.r.t. $x$, and attach $\frac{dy}{dx}$ every time you differentiate a $y$-term. Group $\frac{dy}{dx}$ on one side.
+3. **Variable Power ($u^v$):** If $y = u + v$, differentiate $u$ and $v$ **separately** using $\log u$ and $\log v$, then add $\frac{dy}{dx} = \frac{du}{dx} + \frac{dv}{dx}$.
+4. **Parametric ($x = f(t), y = g(t)$):** Compute $\frac{dy}{dx} = \frac{dy/dt}{dx/dt}$. For $\frac{d^2y}{dx^2}$, differentiate $\frac{dy}{dx}$ w.r.t. $t$ and **divide by $\frac{dx}{dt}$**.
 
 ---
 
-## ⚡ 4. CUET 20-Second Shortcut Corner
+## 3. ✍️ Worked Examples (The "Show Me" Phase)
 
-1. **L'Hôpital's Rule for Continuity `k` MCQs (10-Second Life-Saver!):**
-   - For `lim(x→a) f(x)/g(x)` giving **`0/0`**, **differentiate Top and Bottom separately** and plug `x = a`!
-   - *Check on Ex 5.1 Q26 above:* `d/dx(k cos x) / d/dx(π - 2x) = (-k sin x) / (-2)`. Plug `x = π/2`: `(-k · 1)/(-2) = k/2 = 3` ⇒ **`k = 6`** in 5 seconds!
-2. **Modulus `|x - a|` Continuity vs Differentiability:**
-   - `|x - a|` is **ALWAYS continuous** everywhere, **NOT differentiable** at sharp corner **`x = a`**!
-   - Greatest Integer `[x]` is **discontinuous** (and not differentiable) at **every integer**.
-3. **Shortcut for `d/dx(xˣ)`:**
-   - Memorize **`d/dx(xˣ) = xˣ (1 + log x)`**! Saves 60 seconds in CUET!
-4. **Implicit Derivative Partial-Derivative Shortcut:**
-   - If `F(x, y) = 0`, then **`dy/dx = - (∂F/∂x) / (∂F/∂y)`** *(Differentiate treating `y` as constant on top, `x` as constant on bottom, with a minus sign!)*.
+### Example 1 (Easy) — NCERT Example 31 & Ex 5.1 Q28
+**Question (NCERT Example 31):** Find $\frac{dy}{dx}$, if $x = a\cos\theta$ and $y = a\sin\theta$.
+
+**Solution:**
+1. Differentiate $x$ and $y$ with respect to the parameter $\theta$:
+   $$\frac{dx}{d\theta} = -a\sin\theta, \quad \frac{dy}{d\theta} = a\cos\theta$$
+2. Use the parametric formula $\frac{dy}{dx} = \frac{dy/d\theta}{dx/d\theta}$:
+   $$\frac{dy}{dx} = \frac{a\cos\theta}{-a\sin\theta} = -\cot\theta$$
 
 ---
 
-## ⚠️ 5. Top 5 Mistake Traps to Avoid
+### Example 2 (Medium/Board Level) — NCERT Exercise 5.7, Q13
+**Question:** If $y = 3\cos(\log x) + 4\sin(\log x)$, show that $x^2 y_2 + x y_1 + y = 0$.
 
-1. **Writing `log(u + v) = log u + log v`:** BIGGEST MISTAKE! Log NEVER splits `+` or `-`. Always let `y = u + v` and use log on `u` and `v` separately.
-2. **Parametric 2nd Derivative `d²y/dx²`:** Do NOT just do `(d²y/dt²) / (d²x/dt²)`! You MUST do **`[ d/dt(dy/dx) ] ÷ (dx/dt)`**!
-3. **Forgetting Chain Rule on `sin²x` or `log(cos x)`:** `d/dx(sin²x) = 2 sin x · cos x` (don't forget `cos x`!).
-4. **Saying `d/dx(aˣ) = x aˣ⁻¹`:** NO! Base is constant, power is variable ⇒ **`aˣ log a`**! (And `d/dx(e²) = 0`, it's a constant!)
-5. **Forgetting to check `x ≠ a` vs `x = a` when finding `k` in Continuity.**
-
----
-
-## ✅ 6. Targeted Must-Do NCERT Checklist (`lemh105.pdf`)
-
-Just **15 questions** cover the entire chapter:
-- **Ex 5.1:** Q17, Q26, Q28, Q30
-- **Ex 5.2:** Q4, Q6
-- **Ex 5.3:** Q6, Q10, Q13
-- **Ex 5.4:** Q5, Q9
-- **Ex 5.5:** Q6, Q9, Q14
-- **Ex 5.6:** Q6, Q11
-- **Ex 5.7:** Q13, Q16, Q17
+**Solution (Full Step-Marking Format):**
+1. Differentiate both sides with respect to $x$ to find $y_1 = \frac{dy}{dx}$:
+   $$y_1 = 3(-\sin(\log x)) \cdot \frac{1}{x} + 4\cos(\log x) \cdot \frac{1}{x}$$
+   $$y_1 = \frac{-3\sin(\log x) + 4\cos(\log x)}{x}$$
+2. **Smart step:** Multiply both sides by $x$ before taking the second derivative:
+   $$x y_1 = -3\sin(\log x) + 4\cos(\log x)$$
+3. Differentiate again with respect to $x$ (apply Product Rule on the left):
+   $$x y_2 + y_1(1) = -3\cos(\log x)\cdot\frac{1}{x} - 4\sin(\log x)\cdot\frac{1}{x}$$
+   $$x y_2 + y_1 = \frac{-[3\cos(\log x) + 4\sin(\log x)]}{x}$$
+4. Notice the numerator inside the bracket is $y$:
+   $$x y_2 + y_1 = \frac{-y}{x}$$
+5. Multiply both sides by $x$:
+   $$x^2 y_2 + x y_1 = -y \Rightarrow x^2 y_2 + x y_1 + y = 0$$
+   Hence proved.
 
 ---
 
-## 💪 7. 5-Question Confidence Check
+### Example 3 (Hard/CUET Level) — NCERT Exercise 5.5, Q6 & Example 43
+**Question (NCERT Example 43):** Differentiate $\sin^2 x$ with respect to $e^{\cos x}$.
 
-1. Find `k` if `f(x) = { kx + 1 if x ≤ 5 ; 3x - 5 if x > 5 }` is continuous at `x = 5` *(Ex 5.1 Q28)*.
-2. Differentiate `y = sin(cos(x²))` w.r.t. `x`.
-3. Find `dy/dx` if `x² + xy + y² = 100`.
-4. If `x = at², y = 2at`, find `dy/dx` and `d²y/dx²`.
-5. Where is `f(x) = |x - 3|` continuous but NOT differentiable?
+**Solution:**
+1. Let $u(x) = \sin^2 x$ and $v(x) = e^{\cos x}$. We need $\frac{du}{dv} = \frac{du/dx}{dv/dx}$.
+2. Differentiate $u$ w.r.t. $x$ using Chain Rule:
+   $$\frac{du}{dx} = 2\sin x \cdot \frac{d}{dx}(\sin x) = 2\sin x \cos x$$
+3. Differentiate $v$ w.r.t. $x$ using Chain Rule:
+   $$\frac{dv}{dx} = e^{\cos x} \cdot \frac{d}{dx}(\cos x) = -(\sin x) e^{\cos x}$$
+4. Divide $\frac{du}{dx}$ by $\frac{dv}{dx}$ (assuming $\sin x \neq 0$):
+   $$\frac{du}{dv} = \frac{2\sin x \cos x}{-(\sin x) e^{\cos x}} = -\frac{2\cos x}{e^{\cos x}}$$
+
+---
+
+## 4. ⚡ The CUET 60-Second Kill
+
+1. **Shortcut 1 — L'Hôpital's Rule for Continuity $k$ MCQs:**
+   When finding $k$ in a $\frac{0}{0}$ limit like $\lim_{x \to \pi/2} \frac{k\cos x}{\pi - 2x} = 3$, differentiate the numerator and denominator **separately** w.r.t. $x$, then plug $x = \frac{\pi}{2}$:
+   $$\frac{-k\sin(\frac{\pi}{2})}{-2} = \frac{k}{2} = 3 \Rightarrow k = 6$$
+   Solved in 5 seconds instead of doing $x = \frac{\pi}{2} + h$ substitution!
+2. **Shortcut 2 — Memorize $\frac{d}{dx}(x^x)$ & Corner Discontinuities:**
+   - $\frac{d}{dx}(x^x) = x^x(1 + \log x)$ (saves 60 seconds in MCQs!).
+   - $|x - a|$ is **always continuous** everywhere, **not differentiable** at $x = a$.
+   - Greatest integer $[x]$ is **discontinuous** (and not differentiable) at every integer $x \in Z$.
+
+---
+
+## 5. 🚨 The Red Zone (Traps to Avoid)
+
+- **Trap #1 ($\log(u + v) = \log u + \log v$):** NEVER split addition inside a logarithm! For $y = x^x + (\sin x)^x$, you MUST set $y = u + v$ and take $\log$ on $u$ and $v$ separately.
+- **Trap #2 (Parametric Second Derivative):** Writing $\frac{d^2y}{dx^2} = \frac{d^2y/dt^2}{d^2x/dt^2}$ is completely wrong! It MUST be:
+  $$\frac{d^2y}{dx^2} = \frac{\frac{d}{dt}(\frac{dy}{dx})}{\frac{dx}{dt}}$$
+- **Trap #3 (Confusing $a^x$ with $x^n$):** $\frac{d}{dx}(a^x) = a^x \log a$, NOT $x a^{x-1}$!
+- **Trap #4 (Missing Chain Rule on $\sin^2 x$):** $\frac{d}{dx}(\sin^2 x) = 2\sin x \cos x$, not $2\sin x$.
+
+---
+
+## 6. 🎯 Your Turn (Practice)
+
+1. **(Easy — NCERT Ex 5.1 Q28):** Find the value of $k$ so that $f(x) = kx + 1$ for $x \le 5$ and $f(x) = 3x - 5$ for $x > 5$ is continuous at $x = 5$.
+2. **(Board-Level — NCERT Ex 5.7 Q17):** If $y = (\tan^{-1} x)^2$, show that $(x^2 + 1)^2 y_2 + 2x(x^2 + 1) y_1 = 2$.
+3. **(CUET MCQ — Standard Derivative):** If $y = e^{\log x}$ for $x > 0$, then $\frac{dy}{dx}$ is equal to:
+   (A) $\frac{1}{x}$   (B) $e^{\log x}$   (C) $1$   (D) $0$
 
 <details>
-<summary><b>🔓 Click to Check Answers</b></summary>
+<summary><b>Click to Reveal Answers & Explanations</b></summary>
 
-1. `LHL = f(5) = 5k + 1`. `RHL = 3(5) - 5 = 10`. So `5k + 1 = 10` ⇒ **`k = 9/5`**.
-2. `cos(cos(x²)) · (-sin(x²)) · 2x =` **`-2x sin(x²) cos(cos(x²))`**.
-3. `2x + x(dy/dx) + y + 2y(dy/dx) = 0` ⇒ **`dy/dx = -(2x + y)/(x + 2y)`**.
-4. `dx/dt = 2at`, `dy/dt = 2a` ⇒ `dy/dx = 1/t`. Then `d²y/dx² = d/dt(1/t) ÷ (2at) = (-1/t²) / (2at) =` **`-1 / (2at³)`**.
-5. At **`x = 3`** (sharp corner!).
+1. $\text{LHL} = f(5) = 5k + 1$, and $\text{RHL} = \lim_{x \to 5^+}(3x - 5) = 10$. Setting $5k + 1 = 10$ gives $k = \frac{9}{5}$.
+2. $y_1 = \frac{2\tan^{-1} x}{1 + x^2} \Rightarrow (x^2 + 1)y_1 = 2\tan^{-1} x$. Differentiating again: $(x^2 + 1)y_2 + 2x y_1 = \frac{2}{x^2 + 1}$. Multiplying both sides by $(x^2 + 1)$ gives $(x^2 + 1)^2 y_2 + 2x(x^2 + 1)y_1 = 2$.
+3. **(C) $1$**. Since $e^{\log x} = x$ for $x > 0$, we simply have $y = x \Rightarrow \frac{dy}{dx} = 1$.
 
 </details>
